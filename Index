@@ -1,0 +1,2806 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Resmi RT 05 / RW 013 Villa Besakih - Kel. Jatimelati, Kota Bekasi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rtgreen: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            950: '#052e16'
+                        },
+                        rtcream: {
+                            50: '#fdfbf7',
+                            100: '#f7f3e9',
+                            200: '#efe6d4',
+                            300: '#e2d3b5',
+                            400: '#cfb78a',
+                            800: '#594a2b',
+                            900: '#3a2f1a'
+                        },
+                        rtgold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f7f3e9;
+        }
+        @media print {
+            body > *:not(#printable-pdf-container):not(#printable-pdf-keuangan-container) {
+                display: none !important;
+            }
+            #printable-pdf-container, #printable-pdf-keuangan-container {
+                display: block !important;
+                visibility: visible !important;
+                position: absolute !important;
+                left: 0 !important;
+                top: 0 !important;
+                width: 100% !important;
+                background: white !important;
+                color: #0f172a !important;
+                z-index: 99999 !important;
+            }
+            #printable-pdf-container *, #printable-pdf-keuangan-container * {
+                visibility: visible !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-rtcream-100 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-rtgreen-900 text-rtcream-100 shadow-xl border-b border-rtgold-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo & Brand Title -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-11 h-11 bg-gradient-to-br from-rtcream-100 to-rtcream-200 rounded-xl flex items-center justify-center p-2 shadow-md border border-rtgold-400">
+                        <i class="fa-solid fa-tree-city text-rtgreen-800 text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-extrabold text-base sm:text-lg leading-tight text-rtcream-50 flex items-center gap-2">
+                            RT 05 / RW 013 <span class="text-[10px] bg-rtgold-500 text-rtgreen-950 px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Resmi</span>
+                        </h1>
+                        <p class="text-[11px] sm:text-xs text-rtcream-200 font-medium">Purigading Villa Besakih, Kel. Jatimelati, Kec. Pondok Melati</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation Links (Ordered 1 to 10) -->
+                <nav class="hidden lg:flex space-x-1 xl:space-x-1.5 text-xs font-semibold items-center">
+                    <a href="#beranda" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Beranda</a>
+                    <a href="#profil-rt" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Profil & Program</a>
+                    <a href="#pengurus" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Susunan Pengurus</a>
+                    <a href="#pengumuman" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Pengumuman</a>
+                    <a href="#aktivitas" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Aktivitas</a>
+                    <a href="#keuangan" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Keuangan RT</a>
+                    <a href="#qris-iuran" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition text-rtgold-400 font-bold"><i class="fa-solid fa-qrcode mr-1"></i>Iuran Warga</a>
+                    <a href="#layanan" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Layanan Surat</a>
+                    <a href="#pendataan" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Pendataan Warga</a>
+                    <a href="#lapor" class="px-2 py-2 rounded-lg hover:bg-rtgreen-800 hover:text-rtcream-50 transition">Lapor RT</a>
+                    <button onclick="handleAdminAuthClick()" id="nav-admin-btn" class="ml-2 px-3 py-1.5 rounded-xl bg-rtgold-500 hover:bg-rtgold-600 text-rtgreen-950 font-extrabold text-xs transition flex items-center gap-1.5 shadow-md">
+                        <i class="fa-solid fa-user-gear"></i> <span id="nav-login-txt">Login Pengurus</span>
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden flex items-center gap-2">
+                    <button onclick="openModalLaporIuran()" class="px-2.5 py-1.5 rounded-lg bg-rtgold-500 text-rtgreen-950 font-bold text-xs flex items-center gap-1">
+                        <i class="fa-solid fa-qrcode"></i> <span>Bayar Iuran</span>
+                    </button>
+                    <button onclick="handleAdminAuthClick()" class="px-2.5 py-1.5 rounded-lg bg-rtgreen-800 text-rtcream-100 font-bold text-xs">
+                        <i class="fa-solid fa-user-gear"></i> <span id="mobile-login-txt">Admin</span>
+                    </button>
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-rtgreen-950 border-t border-rtgreen-800 px-4 pt-3 pb-5 space-y-2 text-xs font-semibold">
+            <a href="#beranda" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">1. Beranda</a>
+            <a href="#profil-rt" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">2. Profil & Program Kerja</a>
+            <a href="#pengurus" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">3. Susunan Pengurus RT 05</a>
+            <a href="#pengumuman" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">4. Pengumuman Terkini</a>
+            <a href="#aktivitas" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">5. Aktivitas Warga</a>
+            <a href="#keuangan" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">6. Keuangan RT Transparan</a>
+            <a href="#qris-iuran" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtgold-400 hover:bg-rtgreen-800 font-bold">7. QRIS & Pembayaran Iuran RT</a>
+            <a href="#layanan" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">8. Layanan Surat Pengantar</a>
+            <a href="#pendataan" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">9. Pendataan Warga Mandiri</a>
+            <a href="#lapor" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-rtcream-100 hover:bg-rtgreen-800">10. Lapor RT / Pengaduan</a>
+        </div>
+    </header>
+
+    <!-- 1. Beranda Section -->
+    <section id="beranda" class="relative bg-gradient-to-br from-rtgreen-950 via-rtgreen-900 to-rtgreen-800 text-rtcream-50 py-12 lg:py-16 overflow-hidden border-b-4 border-rtgold-500">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#efe6d4_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Hero Title & Quick Action Buttons -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 bg-rtgold-500/20 text-rtgold-400 px-3.5 py-1.5 rounded-full border border-rtgold-500/30 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-house-flag"></i> Selamat Datang Warga RT 05
+                    </div>
+                    <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+                        Portal Layanan & Transparansi <span class="text-rtgold-400">RT 05 RW 013</span> Purigading Villa Besakih
+                    </h1>
+                    <p class="text-rtcream-200 text-xs sm:text-sm leading-relaxed max-w-2xl font-medium">
+                        Sistem informasi resmi untuk kemudahan pelayanan administrasi surat, transparansi kas keuangan, pendataan warga, dan laporan aduan masyarakat Kelurahan Jatimelati.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1">
+                        <a href="#layanan" class="bg-rtgold-500 hover:bg-rtgold-600 text-rtgreen-950 font-extrabold px-4 py-2.5 rounded-xl transition text-xs shadow-lg flex items-center gap-2">
+                            <i class="fa-solid fa-file-signature"></i> Ajukan Surat Pengantar
+                        </a>
+                        <a href="#pendataan" class="bg-rtgreen-800 hover:bg-rtgreen-700 text-white font-bold px-4 py-2.5 rounded-xl transition text-xs border border-rtcream-100/20 flex items-center gap-2">
+                            <i class="fa-solid fa-address-card"></i> Pendataan Warga
+                        </a>
+                        <a href="#lapor" class="bg-white/10 hover:bg-white/20 text-white font-bold px-4 py-2.5 rounded-xl transition text-xs border border-rtcream-100/20 flex items-center gap-2">
+                            <i class="fa-solid fa-bullhorn text-rtgold-400"></i> Lapor RT
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Stats Summary Linked to Resident Data & Demographic Charts -->
+                <div class="lg:col-span-5 space-y-3">
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-rtcream-100/20 text-center shadow-md">
+                            <div class="w-7 h-7 bg-rtgold-500/20 text-rtgold-400 rounded-lg flex items-center justify-center mx-auto mb-1 text-xs border border-rtgold-500/30">
+                                <i class="fa-solid fa-house-chimney"></i>
+                            </div>
+                            <h3 class="text-base font-extrabold text-white" id="stat-total-kk">0</h3>
+                            <p class="text-[10px] text-rtcream-200 font-medium">Kepala Keluarga (KK)</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-rtcream-100/20 text-center shadow-md">
+                            <div class="w-7 h-7 bg-rtgold-500/20 text-rtgold-400 rounded-lg flex items-center justify-center mx-auto mb-1 text-xs border border-rtgold-500/30">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <h3 class="text-base font-extrabold text-white" id="stat-total-warga">0</h3>
+                            <p class="text-[10px] text-rtcream-200 font-medium">Total Jiwa / Warga</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-rtcream-100/20 text-center shadow-md">
+                            <div class="w-7 h-7 bg-rtgold-500/20 text-rtgold-400 rounded-lg flex items-center justify-center mx-auto mb-1 text-xs border border-rtgold-500/30">
+                                <i class="fa-solid fa-user-check"></i>
+                            </div>
+                            <h3 class="text-xs sm:text-sm font-extrabold text-rtcream-100" id="stat-total-tetap">0 KK</h3>
+                            <p class="text-[10px] text-rtcream-200 font-medium">Warga Tetap</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-rtcream-100/20 text-center shadow-md">
+                            <div class="w-7 h-7 bg-rtgold-500/20 text-rtgold-400 rounded-lg flex items-center justify-center mx-auto mb-1 text-xs border border-rtgold-500/30">
+                                <i class="fa-solid fa-vault"></i>
+                            </div>
+                            <h3 class="text-xs sm:text-sm font-extrabold text-rtgold-400" id="stat-saldo-rt">Rp 0</h3>
+                            <p class="text-[10px] text-rtcream-200 font-medium">Saldo Kas Keuangan</p>
+                        </div>
+                    </div>
+
+                    <!-- Side-by-Side Demographics Charts -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <div class="bg-white p-2.5 rounded-xl border border-rtcream-300 shadow-md text-slate-800">
+                            <div class="flex items-center justify-between mb-1 border-b border-rtcream-200 pb-1">
+                                <h3 class="font-extrabold text-rtgreen-900 text-[10px] flex items-center gap-1">
+                                    <i class="fa-solid fa-venus-mars text-blue-600"></i> Gender Jiwa
+                                </h3>
+                                <span class="text-[9px] bg-rtcream-200 text-rtgreen-950 font-extrabold px-1.5 py-0.5 rounded-full" id="txt-total-jiwa-chart">6 Jiwa</span>
+                            </div>
+                            <div class="w-full h-[110px] flex items-center justify-center">
+                                <canvas id="genderChart"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-2.5 rounded-xl border border-rtcream-300 shadow-md text-slate-800">
+                            <div class="flex items-center justify-between mb-1 border-b border-rtcream-200 pb-1">
+                                <h3 class="font-extrabold text-rtgreen-900 text-[10px] flex items-center gap-1">
+                                    <i class="fa-solid fa-house-chimney-user text-rtgold-600"></i> Status Warga
+                                </h3>
+                                <span class="text-[9px] bg-rtcream-200 text-rtgreen-950 font-extrabold px-1.5 py-0.5 rounded-full" id="txt-total-kk-chart">3 KK</span>
+                            </div>
+                            <div class="w-full h-[110px] flex items-center justify-center">
+                                <canvas id="statusWargaChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Profil, Visi Misi, Roadmap & Program Kerja Section -->
+    <section id="profil-rt" class="py-12 bg-rtcream-100 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-xs font-extrabold text-rtgreen-800 uppercase tracking-widest bg-rtcream-200 px-3.5 py-1 rounded-full border border-rtcream-300">Profil & Visi Pengurus</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-3">Profil RT 05 RW 013 Villa Besakih</h2>
+                <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed" id="display-profile-text">
+                    RT 05 / RW 013 Purigading Villa Besakih bertekad membangun lingkungan perumahan yang aman, bersih, tertib, serta mengedepankan asas kekeluargaan dan keterbukaan informasi bagi seluruh warga.
+                </p>
+            </div>
+
+            <!-- Visi & Misi Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-rtcream-300 shadow-sm relative overflow-hidden">
+                    <div class="w-10 h-10 rounded-xl bg-rtgreen-900 text-rtgold-400 flex items-center justify-center text-xl font-bold mb-3 shadow">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-rtgreen-900 mb-2">Visi Pengurus (2026 - 2031)</h3>
+                    <p class="text-xs text-slate-700 leading-relaxed font-medium bg-rtcream-50 p-3.5 rounded-xl border border-rtcream-200" id="display-visi-text">
+                        Terwujudnya lingkungan RT 05 Purigading Villa Besakih yang Rukun, Aman, Sejahtera, Asri, dan Transparan Berbasis Digital.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-rtcream-300 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-rtgold-500 text-rtgreen-950 flex items-center justify-center text-xl font-bold mb-3 shadow">
+                        <i class="fa-solid fa-list-check"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-rtgreen-900 mb-2">Misi Pengurus</h3>
+                    <ul class="space-y-1.5 text-xs text-slate-700 list-disc list-inside font-medium" id="display-misi-list">
+                        <li>Meningkatkan sistem keamanan & ketertiban lingkungan 24 jam.</li>
+                        <li>Transparansi pengelolaan keuangan kas RT berbasis laporan digital berkala.</li>
+                        <li>Menggalakkan kerja bakti kebersihan dan penghijauan fasilitas umum.</li>
+                        <li>Mempererat tali silaturahmi warga melalui aktivitas olahraga & keagamaan.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Roadmap 2026 - 2031 -->
+            <div class="bg-white p-6 rounded-2xl border border-rtcream-300 shadow-sm">
+                <div class="flex items-center justify-between pb-3 mb-5 border-b border-rtcream-200">
+                    <div>
+                        <span class="text-xs font-bold text-rtgold-600 uppercase tracking-wider">Tahapan Pembangunan</span>
+                        <h3 class="text-base sm:text-lg font-extrabold text-rtgreen-900">Roadmap Kepengurusan (2026 - 2031)</h3>
+                    </div>
+                    <button onclick="openAdminPanelTab('setting')" class="admin-only hidden text-xs font-bold bg-rtcream-200 hover:bg-rtcream-300 text-rtgreen-900 px-3 py-1.5 rounded-xl transition">
+                        <i class="fa-solid fa-pen-to-square mr-1"></i> Edit Roadmap
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="display-roadmap-container">
+                    <!-- Dynamic Roadmap Cards -->
+                </div>
+            </div>
+
+            <!-- Program Kerja Unggulan -->
+            <div class="bg-white p-6 rounded-2xl border border-rtcream-300 shadow-sm">
+                <div class="flex items-center justify-between pb-3 mb-5 border-b border-rtcream-200">
+                    <div>
+                        <span class="text-xs font-bold text-rtgreen-700 uppercase tracking-wider">Program Unggulan</span>
+                        <h3 class="text-base sm:text-lg font-extrabold text-rtgreen-900">Program Kerja RT 05 RW 013</h3>
+                    </div>
+                    <button onclick="openAdminPanelTab('setting')" class="admin-only hidden text-xs font-bold bg-rtcream-200 hover:bg-rtcream-300 text-rtgreen-900 px-3 py-1.5 rounded-xl transition">
+                        <i class="fa-solid fa-pen-to-square mr-1"></i> Edit Program Kerja
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5" id="display-program-container">
+                    <!-- Dynamic Program Kerja Cards -->
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3. Pengurus RT Section -->
+    <section id="pengurus" class="py-12 bg-white border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-xs font-bold text-rtgreen-800 uppercase tracking-widest bg-rtcream-200 px-3 py-1 rounded-full">Struktur Organisasi</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-2">Pengurus RT 05 RW 013 (Periode 2026 - 2031)</h2>
+                <p class="text-slate-600 text-xs sm:text-sm mt-1">Struktur kepengurusan resmi Purigading Villa Besakih, Kel. Jatimelati, Kec. Pondok Melati.</p>
+            </div>
+
+            <!-- Pengurus Inti Header -->
+            <div class="pb-2 border-b-2 border-rtgreen-800/20 flex items-center justify-between">
+                <h3 class="text-base font-extrabold text-rtgreen-900 flex items-center gap-2">
+                    <i class="fa-solid fa-user-shield text-rtgreen-700"></i> Pengurus Inti
+                </h3>
+                <span class="text-xs font-semibold text-slate-500">Masa Bakti 2026 - 2031</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                <!-- Ketua RT -->
+                <div class="bg-rtcream-50 rounded-2xl p-5 border border-rtcream-300 shadow-sm flex flex-col items-center text-center group">
+                    <div class="relative mb-3">
+                        <div class="w-28 h-28 rounded-2xl overflow-hidden border-2 border-rtgreen-800 shadow-md bg-rtcream-200 flex items-center justify-center">
+                            <img src="https://placehold.co/300x300/166534/ffffff?text=Hery+Jauhari" alt="Ketua RT" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://placehold.co/300x300/166534/ffffff?text=Ketua+RT';">
+                        </div>
+                        <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-rtgreen-800 text-rtcream-50 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow border border-rtcream-300 whitespace-nowrap">
+                            Ketua RT 05
+                        </span>
+                    </div>
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm mt-2">Hery Jauhari S.Sos.MM.</h4>
+                    <p class="text-xs text-slate-500 mt-0.5 font-medium"><i class="fa-solid fa-house-user mr-1 text-rtgreen-700"></i> Blok H 8 No 1 Vila Besakih</p>
+                    <a href="https://wa.me/6281311530954" target="_blank" class="mt-2 inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold rounded-lg transition shadow-sm">
+                        <i class="fa-brands fa-whatsapp text-sm"></i> 081311530954
+                    </a>
+                    <p class="text-xs text-slate-600 mt-2 bg-rtcream-100 px-3 py-1 rounded-lg w-full border border-rtcream-300/60">Penanggung Jawab Utama Lingkungan & Koordinasi RW</p>
+                </div>
+
+                <!-- Sekretaris -->
+                <div class="bg-rtcream-50 rounded-2xl p-5 border border-rtcream-300 shadow-sm flex flex-col items-center text-center group">
+                    <div class="relative mb-3">
+                        <div class="w-28 h-28 rounded-2xl overflow-hidden border-2 border-rtgreen-800 shadow-md bg-rtcream-200 flex items-center justify-center">
+                            <img src="https://placehold.co/300x300/166534/ffffff?text=Hari+Fitriana" alt="Sekretaris" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://placehold.co/300x300/166534/ffffff?text=Sekretaris';">
+                        </div>
+                        <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-rtgreen-800 text-rtcream-50 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow border border-rtcream-300 whitespace-nowrap">
+                            Sekretaris RT
+                        </span>
+                    </div>
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm mt-2">Hari Fitriana</h4>
+                    <p class="text-xs text-slate-500 mt-0.5 font-medium"><i class="fa-solid fa-house-user mr-1 text-rtgreen-700"></i> Purigading Villa Besakih</p>
+                    <a href="https://wa.me/6287868504849" target="_blank" class="mt-2 inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold rounded-lg transition shadow-sm">
+                        <i class="fa-brands fa-whatsapp text-sm"></i> 087868504849
+                    </a>
+                    <p class="text-xs text-slate-600 mt-2 bg-rtcream-100 px-3 py-1 rounded-lg w-full border border-rtcream-300/60">Administrasi Surat Menyurat & Pendataan Warga</p>
+                </div>
+
+                <!-- Bendahara -->
+                <div class="bg-rtcream-50 rounded-2xl p-5 border border-rtcream-300 shadow-sm flex flex-col items-center text-center group">
+                    <div class="relative mb-3">
+                        <div class="w-28 h-28 rounded-2xl overflow-hidden border-2 border-rtgreen-800 shadow-md bg-rtcream-200 flex items-center justify-center">
+                            <img src="https://placehold.co/300x300/166534/ffffff?text=Rusdi" alt="Bendahara" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://placehold.co/300x300/166534/ffffff?text=Bendahara';">
+                        </div>
+                        <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-rtgreen-800 text-rtcream-50 text-[10px] font-bold px-2.5 py-0.5 rounded-full shadow border border-rtcream-300 whitespace-nowrap">
+                            Bendahara RT
+                        </span>
+                    </div>
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm mt-2">Rusdi</h4>
+                    <p class="text-xs text-slate-500 mt-0.5 font-medium"><i class="fa-solid fa-house-user mr-1 text-rtgreen-700"></i> Purigading Villa Besakih</p>
+                    <p class="text-xs text-slate-600 mt-2 bg-rtcream-100 px-3 py-1 rounded-lg w-full border border-rtcream-300/60">Pengelolaan & Laporan Keuangan Kas RT</p>
+                </div>
+            </div>
+
+            <!-- Seksi Operasional Header -->
+            <div class="pb-2 border-b-2 border-rtgreen-800/20 flex items-center justify-between pt-2">
+                <h3 class="text-base font-extrabold text-rtgreen-900 flex items-center gap-2">
+                    <i class="fa-solid fa-users-gear text-rtgreen-700"></i> Bidang / Seksi Pendukung (Operasional)
+                </h3>
+                <span class="text-xs font-semibold text-slate-500">Masa Bakti 2026 - 2031</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Seksi Keamanan -->
+                <div class="bg-rtcream-50 rounded-2xl p-4 border border-rtcream-300 shadow-sm flex flex-col items-center text-center">
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm">Pudiarto</h4>
+                    <span class="text-[10px] bg-rose-100 text-rose-800 font-bold px-2.5 py-0.5 rounded-full my-1">Seksi Keamanan / Perwakilan RW</span>
+                    <p class="text-xs text-slate-500">Pengawasan Keamanan Lingkungan & Utusan RW 013</p>
+                </div>
+
+                <!-- Seksi Kreativitas -->
+                <div class="bg-rtcream-50 rounded-2xl p-4 border border-rtcream-300 shadow-sm flex flex-col items-center text-center">
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm">Ivan Dinata</h4>
+                    <span class="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-2.5 py-0.5 rounded-full my-1">Seksi Kreativitas & Inovasi</span>
+                    <p class="text-xs text-slate-500">Pengembangan Program Inovatif & Kegiatan Pemuda</p>
+                </div>
+
+                <!-- Seksi Sarpras -->
+                <div class="bg-rtcream-50 rounded-2xl p-4 border border-rtcream-300 shadow-sm flex flex-col items-center text-center">
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm">Teguh Widodo</h4>
+                    <span class="text-[10px] bg-amber-100 text-amber-800 font-bold px-2.5 py-0.5 rounded-full my-1">Seksi Sarana & Prasarana</span>
+                    <p class="text-xs text-slate-500">Pemeliharaan Fasilitas Umum & Penerangan Jalan</p>
+                </div>
+
+                <!-- Seksi Sosial -->
+                <div class="bg-rtcream-50 rounded-2xl p-4 border border-rtcream-300 shadow-sm flex flex-col items-center text-center">
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm">Dimhari</h4>
+                    <span class="text-[10px] bg-blue-100 text-blue-800 font-bold px-2.5 py-0.5 rounded-full my-1">Seksi Sosial</span>
+                    <p class="text-xs text-slate-500">Penanganan Kegiatan Sosial Warga & Belasungkawa</p>
+                </div>
+
+                <!-- Seksi Kerohanian -->
+                <div class="bg-rtcream-50 rounded-2xl p-4 border border-rtcream-300 shadow-sm flex flex-col items-center text-center">
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm">Iwan Budiwan</h4>
+                    <span class="text-[10px] bg-teal-100 text-teal-800 font-bold px-2.5 py-0.5 rounded-full my-1">Seksi Kerohanian</span>
+                    <p class="text-xs text-slate-500">Pembina Kegiatan Keagamaan & Pengajian Warga</p>
+                </div>
+
+                <!-- Seksi Donasi -->
+                <div class="bg-rtcream-50 rounded-2xl p-4 border border-rtcream-300 shadow-sm flex flex-col items-center text-center">
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm">Sugianto</h4>
+                    <span class="text-[10px] bg-purple-100 text-purple-800 font-bold px-2.5 py-0.5 rounded-full my-1">Seksi Donasi</span>
+                    <p class="text-xs text-slate-500">Penggalangan Dana Sosial & Bantuan Musibah</p>
+                </div>
+
+                <!-- Seksi Humas -->
+                <div class="bg-rtcream-50 rounded-2xl p-4 border border-rtcream-300 shadow-sm flex flex-col items-center text-center">
+                    <h4 class="font-extrabold text-rtgreen-900 text-sm">Fajar Budi</h4>
+                    <span class="text-[10px] bg-indigo-100 text-indigo-800 font-bold px-2.5 py-0.5 rounded-full my-1">Seksi Humas & Informasi</span>
+                    <p class="text-xs text-slate-500">Publikasi Informasi Portal RT & Komunikasi Warga</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Pengumuman Section -->
+    <section id="pengumuman" class="py-12 bg-rtcream-100 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rtgreen-800 uppercase tracking-widest bg-rtcream-200 px-3 py-1 rounded-full">Pemberitahuan Warga</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-2">Pengumuman Terkini</h2>
+                <p class="text-slate-600 text-xs sm:text-sm mt-1">Informasi penting dari Pengurus RT 05 RW 013 Purigading Villa Besakih.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl p-5 border border-rtcream-300 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-rose-100 text-rose-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Penting</span>
+                            <span class="text-xs text-slate-400">01 Ags 2026</span>
+                        </div>
+                        <h3 class="font-bold text-rtgreen-900 text-sm mb-1.5">Persiapan Peringatan HUT RI ke-81</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">Pembentukan panitia lomba anak-anak dan pemasangan bendera serentak di sepanjang gang perumahan Villa Besakih.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-rtcream-200 flex items-center gap-2 text-xs text-rtgreen-800 font-semibold">
+                        <i class="fa-regular fa-calendar-check"></i> Rapat Panitia: Sabtu, 08 Ags (19.30)
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-rtcream-300 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Kesehatan</span>
+                            <span class="text-xs text-slate-400">28 Jul 2026</span>
+                        </div>
+                        <h3 class="font-bold text-rtgreen-900 text-sm mb-1.5">Jadwal Fogging & Pembagian Abate</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">Penyemprotan nyamuk Aedes aegypti bekerja sama dengan Puskesmas Jatimelati guna meminimalisir demam berdarah.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-rtcream-200 flex items-center gap-2 text-xs text-rtgreen-800 font-semibold">
+                        <i class="fa-regular fa-calendar-check"></i> Pelaksanaan: Minggu, 09 Ags (08.00)
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-rtcream-300 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Keamanan</span>
+                            <span class="text-xs text-slate-400">20 Jul 2026</span>
+                        </div>
+                        <h3 class="font-bold text-rtgreen-900 text-sm mb-1.5">Himbauan Tamu Wajib Lapor 1x24 Jam</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">Diharapkan kepada seluruh warga yang menerima tamu menginap lebih dari 24 jam untuk melaporkan via form Lapor RT.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-rtcream-200 flex items-center gap-2 text-xs text-rtgreen-800 font-semibold">
+                        <i class="fa-regular fa-bell"></i> Berlaku Selamanya
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Aktivitas Warga Section -->
+    <section id="aktivitas" class="py-12 bg-rtcream-50 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold text-rtgreen-800 uppercase tracking-widest bg-rtcream-200 px-3 py-1 rounded-full">Kebersamaan Lingkungan</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-2">Aktivitas & Kegiatan Warga RT 05</h2>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-1">Agenda kebersamaan, olahraga, keagamaan, serta kegiatan sosial di Purigading Villa Besakih.</p>
+                </div>
+                <button onclick="openUploadAktivitasModal()" class="bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-bold px-4 py-2.5 rounded-2xl shadow transition text-xs flex items-center gap-2">
+                    <i class="fa-solid fa-camera-retro text-rtgold-400 text-sm"></i> Upload Foto & Kegiatan Baru
+                </button>
+            </div>
+
+            <!-- Activity Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2 mb-6" id="aktivitas-filter-container">
+                <button onclick="filterAktivitas('semua')" class="akt-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-rtgreen-800 text-rtcream-50 shadow" data-kat="semua">
+                    Semua Kegiatan
+                </button>
+                <button onclick="filterAktivitas('olahraga')" class="akt-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-white text-rtgreen-900 border border-rtcream-300 hover:bg-rtcream-200" data-kat="olahraga">
+                    Olahraga
+                </button>
+                <button onclick="filterAktivitas('sosial')" class="akt-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-white text-rtgreen-900 border border-rtcream-300 hover:bg-rtcream-200" data-kat="sosial">
+                    Sosial & Keagamaan
+                </button>
+                <button onclick="filterAktivitas('kebersihan')" class="akt-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-white text-rtgreen-900 border border-rtcream-300 hover:bg-rtcream-200" data-kat="kebersihan">
+                    Gotong Royong
+                </button>
+            </div>
+
+            <!-- Activity Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="aktivitas-grid">
+                <!-- Rendered Dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Keuangan RT Section -->
+    <section id="keuangan" class="py-12 bg-rtcream-100 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold text-rtgreen-800 uppercase tracking-widest bg-rtcream-200 px-3 py-1 rounded-full">Transparansi Keuangan</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-2">Laporan Keuangan Kas RT 05</h2>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-1">Rekapitulasi pemasukan iuran warga dan pengeluaran operasional lingkungan Villa Besakih.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="bg-white px-4 py-2.5 rounded-2xl border border-rtcream-300 shadow-sm text-right">
+                        <p class="text-[11px] text-slate-500 font-medium">Saldo Kas Saat Ini</p>
+                        <p class="text-lg font-extrabold text-rtgreen-800" id="keuangan-saldo-txt">Rp 0</p>
+                    </div>
+                    <button onclick="openAdminPanelTab('keuangan')" class="admin-only hidden bg-rtgold-600 hover:bg-rtgold-700 text-white p-2.5 rounded-2xl shadow transition text-xs font-bold flex items-center gap-1.5" title="Input Transaksi Baru">
+                        <i class="fa-solid fa-plus-circle text-base"></i> Input Transaksi
+                    </button>
+                </div>
+            </div>
+
+            <!-- Financial Summary Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="bg-white p-4 rounded-2xl border border-rtcream-300 shadow-sm flex items-center justify-between">
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold">Total Pemasukan</p>
+                        <p class="text-base sm:text-lg font-bold text-emerald-700 mt-0.5" id="stat-pemasukan-txt">+Rp 0</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm">
+                        <i class="fa-solid fa-arrow-down-left"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-rtcream-300 shadow-sm flex items-center justify-between">
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold">Total Pengeluaran</p>
+                        <p class="text-base sm:text-lg font-bold text-rose-700 mt-0.5" id="stat-pengeluaran-txt">-Rp 0</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-sm">
+                        <i class="fa-solid fa-arrow-up-right"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-rtcream-300 shadow-sm flex items-center justify-between">
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold">Laporan Iuran Masuk</p>
+                        <p class="text-base sm:text-lg font-bold text-rtgreen-800 mt-0.5" id="stat-iuran-count-txt">0 Laporan</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-xl bg-rtcream-200 text-rtgreen-900 flex items-center justify-center font-bold text-sm">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-4 bg-white p-5 rounded-2xl shadow-sm border border-rtcream-300 flex flex-col items-center justify-center">
+                    <h3 class="font-bold text-rtgreen-900 text-xs mb-3">Proporsi Pemasukan vs Pengeluaran</h3>
+                    <div class="w-full max-w-[220px] h-[220px]">
+                        <canvas id="keuanganChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-8 bg-white p-5 rounded-2xl shadow-sm border border-rtcream-300">
+                    <div class="flex items-center justify-between mb-3 pb-2 border-b border-rtcream-200">
+                        <h3 class="font-bold text-rtgreen-900 text-xs flex items-center gap-1.5">
+                            <i class="fa-solid fa-chart-column text-rtgreen-700"></i> Grafik Pemasukan Iuran Bulanan Warga
+                        </h3>
+                        <span class="text-xs font-semibold text-slate-500">Tahun 2026</span>
+                    </div>
+
+                    <div class="w-full h-[220px] flex items-center justify-center">
+                        <canvas id="iuranBulanChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. QR Code Rekening & Iuran Warga Section -->
+    <section id="qris-iuran" class="py-12 bg-rtcream-50 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-xl mx-auto bg-white p-6 rounded-2xl border-2 border-rtgold-500 shadow-lg text-center space-y-4 relative">
+                <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-rtgold-500 text-rtgreen-950 text-[10px] font-extrabold px-3 py-0.5 rounded-full uppercase shadow">
+                    Rekening Resmi RT 05
+                </span>
+
+                <h3 class="text-base font-extrabold text-rtgreen-900 pt-1">Pembayaran Iuran Warga Bulanan</h3>
+                <p class="text-xs text-slate-600">Scan QRIS atau transfer bank resmi di bawah ini untuk pembayaran iuran bulanan / kebersihan.</p>
+
+                <!-- QR Code Image -->
+                <div class="w-44 h-44 mx-auto bg-rtcream-100 p-2.5 rounded-2xl border border-rtcream-300 flex items-center justify-center shadow-inner">
+                    <img id="display-qris-img" src="https://placehold.co/400x400/166534/ffffff?text=QRIS+IURAN+RT+05" alt="QRIS Iuran RT 05" class="w-full h-full object-contain rounded-xl">
+                </div>
+
+                <div class="bg-rtcream-100 p-3 rounded-xl border border-rtcream-200 space-y-1 text-xs">
+                    <p class="text-slate-500 font-medium">Bank Penerima / E-Wallet:</p>
+                    <p class="font-extrabold text-rtgreen-900 text-xs" id="display-bank-name">BANK MANDIRI / QRIS RT 05</p>
+                    <p class="text-slate-500 font-medium mt-1">Nomor Rekening Kas RT:</p>
+                    <div class="flex items-center justify-center gap-2">
+                        <span class="font-mono text-sm font-extrabold text-rtgold-600" id="display-bank-no">156-00-1234567-8</span>
+                        <button onclick="copyRekening()" class="p-1 text-xs bg-white text-slate-700 hover:text-rtgreen-800 rounded-lg border border-rtcream-300 shadow-sm" title="Salin Rekening">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                    <p class="text-[10px] text-slate-500 font-semibold" id="display-bank-an">a.n Kas RT 05 Villa Besakih (Bendahara: Rusdi)</p>
+                </div>
+
+                <button onclick="openModalLaporIuran()" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-cloud-arrow-up text-rtgold-400"></i> Lapor & Upload Bukti Transfer Iuran
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Layanan Surat Online Section -->
+    <section id="layanan" class="py-12 bg-rtcream-100 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold text-rtgreen-700 uppercase tracking-widest bg-rtcream-200 px-3 py-1 rounded-full">Administrasi Digital</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-2">Pengajuan Surat Pengantar Online</h2>
+                <p class="text-slate-600 text-xs sm:text-sm mt-1">Permohonan otomatis tersimpan ke database RT dan dapat diteruskan ke WhatsApp Pengurus.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                <div class="lg:col-span-4 bg-white p-5 rounded-2xl border border-rtcream-300 shadow-sm space-y-4">
+                    <h3 class="text-sm font-bold text-rtgreen-900 flex items-center gap-2 border-b border-rtcream-200 pb-2">
+                        <i class="fa-solid fa-circle-check text-rtgreen-700"></i> Alur Surat Pengantar
+                    </h3>
+                    <ol class="relative border-l-2 border-rtgreen-700/30 ml-3 space-y-4 text-xs">
+                        <li class="pl-4 relative">
+                            <span class="absolute -left-2.5 top-0 flex items-center justify-center w-5 h-5 bg-rtgreen-800 text-rtcream-100 rounded-full font-bold text-[10px] shadow">1</span>
+                            <h4 class="font-bold text-slate-800">Isi Formulir Lengkap</h4>
+                            <p class="text-slate-600 mt-0.5">Isi NIK, nama lengkap, nomor rumah, dan jenis keperluan surat.</p>
+                        </li>
+                        <li class="pl-4 relative">
+                            <span class="absolute -left-2.5 top-0 flex items-center justify-center w-5 h-5 bg-rtgreen-800 text-rtcream-100 rounded-full font-bold text-[10px] shadow">2</span>
+                            <h4 class="font-bold text-slate-800">Verifikasi Database</h4>
+                            <p class="text-slate-600 mt-0.5">Sistem mencatat permohonan ke spreadsheet pengurus.</p>
+                        </li>
+                        <li class="pl-4 relative">
+                            <span class="absolute -left-2.5 top-0 flex items-center justify-center w-5 h-5 bg-rtgreen-800 text-rtcream-100 rounded-full font-bold text-[10px] shadow">3</span>
+                            <h4 class="font-bold text-slate-800">Penerbitan Surat</h4>
+                            <p class="text-slate-600 mt-0.5">Ketua RT menindaklanjuti dan memproses penandatanganan.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="lg:col-span-8 bg-white p-6 rounded-2xl border border-rtcream-300 shadow-md">
+                    <form id="form-surat" onsubmit="handleFormSurat(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nama Lengkap (Sesuai KTP) *</label>
+                                <input type="text" id="surat-nama" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 text-xs bg-rtcream-50/50" placeholder="Contoh: Tri Handoko">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">NIK Pemohon *</label>
+                                <input type="number" id="surat-nik" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 text-xs bg-rtcream-50/50" placeholder="3275xxxxxxxxxxxx">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nomor WhatsApp Aktif *</label>
+                                <input type="tel" id="surat-wa" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 text-xs bg-rtcream-50/50" placeholder="0812xxxxxxxx">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Alamat / Nomor Rumah *</label>
+                                <input type="text" id="surat-rumah" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 text-xs bg-rtcream-50/50" placeholder="Contoh: Villa Besakih Blok F No. 08">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Jenis Surat Pengantar *</label>
+                            <select id="surat-jenis" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 text-xs bg-white">
+                                <option value="">-- Pilih Keperluan Surat --</option>
+                                <option value="Pembuatan / Perubahan KTP & KK">Pembuatan / Perubahan KTP & KK</option>
+                                <option value="Surat Keterangan Domisili">Surat Keterangan Domisili Tempat Tinggal</option>
+                                <option value="Surat Keterangan Usaha (SKU)">Surat Keterangan Usaha (SKU)</option>
+                                <option value="Pengurusan SKCK Kepolisian">Pengurusan SKCK Kepolisian</option>
+                                <option value="Surat Keterangan Menikah / Pindah">Surat Keterangan Menikah / Pindah Wilayah</option>
+                                <option value="Keperluan Lainnya">Keperluan Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Keterangan Tambahan</label>
+                            <textarea id="surat-ket" rows="3" class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 text-xs bg-rtcream-50/50" placeholder="Tuliskan catatan khusus bila ada..."></textarea>
+                        </div>
+
+                        <div id="surat-status-msg" class="hidden text-xs p-3 rounded-xl"></div>
+
+                        <button type="submit" id="btn-submit-surat" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-bold py-3 px-5 rounded-xl transition shadow-md flex items-center justify-center gap-2 text-xs">
+                            <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i> Kirim Permohonan Surat
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Pendataan Warga Section -->
+    <section id="pendataan" class="py-12 bg-rtcream-50 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rtgreen-800 uppercase tracking-widest bg-rtcream-200 px-3 py-1 rounded-full">Sensus Kependudukan</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-2">Form Warga Baru/Penambahan Anggota Keluarga</h2>
+                <p class="text-slate-600 text-xs sm:text-sm mt-1">Lengkapi data Kepala Keluarga beserta seluruh anggota keluarga di bawah ini secara mandiri.</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-white p-6 rounded-2xl border border-rtcream-300 shadow-md">
+                <form id="form-pendataan" onsubmit="handleFormPendataan(event)" class="space-y-5">
+                    <div class="border-b border-rtcream-200 pb-2.5 flex items-center justify-between">
+                        <h3 class="font-extrabold text-rtgreen-900 text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-user-tie text-rtgold-600"></i> 1. Data Kepala Keluarga (KK)
+                        </h3>
+                        <span class="text-[10px] font-bold bg-rtgold-100 text-rtgold-900 px-2 py-0.5 rounded-full border border-rtgold-300">Data Utama</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nama Kepala Keluarga *</label>
+                            <input type="text" id="warga-nama" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="Sesuai KTP">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">NIK KK (16 Digit) *</label>
+                            <input type="number" id="warga-nik" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="3275xxxxxxxxxxxx">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nomor Kartu Keluarga (KK) *</label>
+                            <input type="number" id="warga-kk" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="3275xxxxxxxxxxxx">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nomor WhatsApp Aktif *</label>
+                            <input type="tel" id="warga-wa" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="0812xxxxxxxx">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="sm:col-span-2">
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Alamat / Nomor Rumah Villa Besakih *</label>
+                            <input type="text" id="warga-rumah" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="Contoh: Purigading Villa Besakih Blok F No. 08">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Status Keberadaan *</label>
+                            <select id="warga-status" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-white">
+                                <option value="Tetap">Warga Tetap (Milik Sendiri)</option>
+                                <option value="Kontrak">Warga Kontrak / Indekos</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Jenis Kelamin KK *</label>
+                            <select id="warga-gender" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-white">
+                                <option value="Laki-laki">Laki-Laki</option>
+                                <option value="Perempuan">Perempuan</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Pekerjaan Utama KK</label>
+                            <input type="text" id="warga-pekerjaan" class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="Contoh: Karyawan Swasta / BUMN">
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Family Members Section -->
+                    <div class="border-t border-rtcream-200 pt-4">
+                        <div class="flex items-center justify-between mb-3">
+                            <div>
+                                <h3 class="font-extrabold text-rtgreen-900 text-sm flex items-center gap-2">
+                                    <i class="fa-solid fa-users text-rtgreen-700"></i> 2. Daftar Anggota Keluarga Lainnya
+                                </h3>
+                                <p class="text-[11px] text-slate-500">Tambahkan Istri, Anak, Orang Tua, atau Anggota Keluarga yang tinggal serumah.</p>
+                            </div>
+                            <button type="button" onclick="addFamilyMemberRow()" class="bg-rtcream-200 hover:bg-rtcream-300 text-rtgreen-900 font-bold px-2.5 py-1 rounded-xl text-xs flex items-center gap-1 border border-rtcream-300">
+                                <i class="fa-solid fa-plus-circle text-rtgreen-700"></i> Tambah Anggota
+                            </button>
+                        </div>
+
+                        <div id="family-members-container" class="space-y-2.5">
+                            <!-- Dynamic Family Rows Rendered via JS -->
+                        </div>
+                    </div>
+
+                    <div id="warga-status-msg" class="hidden text-xs p-3 rounded-xl"></div>
+
+                    <button type="submit" id="btn-submit-warga" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-extrabold py-3 px-5 rounded-xl transition shadow-md flex items-center justify-center gap-2 text-xs">
+                        <i class="fa-solid fa-address-card text-rtgold-400"></i> Kirim & Simpan Data Kependudukan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Lapor RT / Pengaduan Warga Section -->
+    <section id="lapor" class="py-12 bg-rtcream-100 border-b border-rtcream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-bold text-rtgreen-800 uppercase tracking-widest bg-rtcream-200 px-3 py-1 rounded-full">Layanan Warga</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rtgreen-900 mt-2">Lapor RT / Pengaduan Warga</h2>
+                <p class="text-slate-600 text-xs sm:text-sm mt-1">Sampaikan masukan, aduan lingkungan, atau laporan tamu/kejadian secara langsung kepada pengurus RT 05.</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-white p-6 rounded-2xl border border-rtcream-300 shadow-md">
+                <form id="form-lapor" onsubmit="handleFormLapor(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nama Pelapor *</label>
+                            <input type="text" id="lapor-nama" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="Nama lengkap Anda">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Blok / Nomor Rumah *</label>
+                            <input type="text" id="lapor-rumah" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="Contoh: Blok F No. 08">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Kategori Laporan *</label>
+                        <select id="lapor-kategori" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-white">
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="Keamanan & Ketertiban">Keamanan & Ketertiban</option>
+                            <option value="Kebersihan & Saluran Air">Kebersihan & Saluran Air</option>
+                            <option value="Fasilitas & Lampu Jalan">Fasilitas & Lampu Jalan</option>
+                            <option value="Lapor Tamu Menginap">Lapor Tamu Menginap (1x24 Jam)</option>
+                            <option value="Saran & Masukan">Saran & Masukan Warga</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Pesan / Detail Laporan *</label>
+                        <textarea id="lapor-pesan" rows="4" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50/50" placeholder="Jelaskan laporan atau aduan Anda secara rinci..."></textarea>
+                    </div>
+
+                    <div id="lapor-status-msg" class="hidden text-xs p-3 rounded-xl"></div>
+
+                    <button type="submit" id="btn-submit-lapor" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-bold py-3 px-5 rounded-xl transition shadow-md flex items-center justify-center gap-2 text-xs">
+                        <i class="fa-solid fa-paper-plane text-rtgold-400"></i> Kirim Laporan Warga
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="bg-rtgreen-950 text-rtcream-200 pt-10 pb-6 border-t border-rtgreen-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-3">
+                        <div class="w-8 h-8 bg-rtcream-200 rounded-lg flex items-center justify-center p-1 text-rtgreen-900 font-bold">
+                            <i class="fa-solid fa-tree-city"></i>
+                        </div>
+                        <h3 class="text-white font-extrabold text-sm">RT 05 / RW 013 Villa Besakih</h3>
+                    </div>
+                    <p class="text-xs text-rtcream-200/80 leading-relaxed">
+                        Purigading Villa Besakih, Kelurahan Jatimelati, Kecamatan Pondok Melati, Kota Bekasi, Jawa Barat 17415.
+                    </p>
+                    <p class="text-[11px] mt-3 text-rtcream-400">
+                        © 2026 Pengurus RT 05 RW 013 Purigading Villa Besakih.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-xs mb-2.5">Navigasi Utama</h4>
+                    <ul class="space-y-1.5 text-xs">
+                        <li><a href="#beranda" class="hover:text-rtcream-300 transition">1. Beranda</a></li>
+                        <li><a href="#profil-rt" class="hover:text-rtcream-300 transition">2. Profil & Program Kerja</a></li>
+                        <li><a href="#pengurus" class="hover:text-rtcream-300 transition">3. Susunan Pengurus RT 05</a></li>
+                        <li><a href="#pengumuman" class="hover:text-rtcream-300 transition">4. Pengumuman Terkini</a></li>
+                        <li><a href="#aktivitas" class="hover:text-rtcream-300 transition">5. Aktivitas Warga</a></li>
+                        <li><a href="#keuangan" class="hover:text-rtcream-300 transition">6. Keuangan RT Transparan</a></li>
+                        <li><a href="#qris-iuran" class="hover:text-rtcream-300 transition">7. Bayar Iuran Warga</a></li>
+                        <li><a href="#layanan" class="hover:text-rtcream-300 transition">8. Layanan Surat Pengantar</a></li>
+                        <li><a href="#pendataan" class="hover:text-rtcream-300 transition">9. Pendataan Warga Mandiri</a></li>
+                        <li><a href="#lapor" class="hover:text-rtcream-300 transition">10. Lapor RT / Pengaduan</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-rtcream-200 font-bold text-xs mb-2.5 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-emerald-400"></i> Kontak Pengurus RT 05
+                    </h4>
+                    <ul class="space-y-1.5 text-xs mb-4">
+                        <li class="flex justify-between border-b border-rtgreen-900 pb-1">
+                            <span>Ketua RT (Bpk. Hery Jauhari):</span>
+                            <a href="https://wa.me/6281311530954" target="_blank" class="text-rtgold-400 font-mono font-bold hover:underline flex items-center gap-1">
+                                <i class="fa-brands fa-whatsapp"></i> 081311530954
+                            </a>
+                        </li>
+                        <li class="flex justify-between border-b border-rtgreen-900 pb-1">
+                            <span>Sekretaris (Bpk. Hari Fitriana):</span>
+                            <a href="https://wa.me/6287868504849" target="_blank" class="text-rtgold-400 font-mono font-bold hover:underline flex items-center gap-1">
+                                <i class="fa-brands fa-whatsapp"></i> 087868504849
+                            </a>
+                        </li>
+                    </ul>
+
+                    <h4 class="text-rtcream-200 font-bold text-xs mb-2.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone-volume text-rose-400"></i> Kontak Darurat Pondok Melati
+                    </h4>
+                    <ul class="space-y-1.5 text-xs">
+                        <li class="flex justify-between border-b border-rtgreen-900 pb-1">
+                            <span>Call Center Bekasi:</span>
+                            <span class="text-white font-mono font-bold">112</span>
+                        </li>
+                        <li class="flex justify-between border-b border-rtgreen-900 pb-1">
+                            <span>Polsek Pondok Gede:</span>
+                            <span class="text-white font-mono font-bold">(021) 8463110</span>
+                        </li>
+                        <li class="flex justify-between border-b border-rtgreen-900 pb-1">
+                            <span>Puskesmas Jatimelati:</span>
+                            <span class="text-white font-mono font-bold">(021) 84591234</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-rtgreen-900 text-center text-[11px] text-rtcream-400">
+                Portal Resmi RT 05 Purigading Villa Besakih - Dikembangkan untuk keterbukaan dan kerukunan warga.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: Admin Login Modal -->
+    <div id="admin-login-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 border border-rtcream-300 shadow-2xl space-y-4 relative">
+            <button onclick="closeAdminLoginModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="text-center space-y-1">
+                <div class="w-12 h-12 bg-rtgreen-800 text-rtcream-100 rounded-2xl flex items-center justify-center mx-auto text-xl shadow">
+                    <i class="fa-solid fa-user-lock"></i>
+                </div>
+                <h3 class="text-base font-extrabold text-rtgreen-900">Login Admin Pengurus RT</h3>
+                <p class="text-xs text-slate-500">Masukkan kata sandi pengurus untuk mengelola website.</p>
+            </div>
+
+            <form onsubmit="handleAdminLogin(event)" class="space-y-3">
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Password Pengurus *</label>
+                    <input type="password" id="admin-pass-input" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 focus:ring-2 focus:ring-rtgreen-700 outline-none text-xs bg-rtcream-50" placeholder="Masukkan password admin...">
+                </div>
+
+                <div id="admin-login-error" class="hidden text-xs text-rose-600 font-bold bg-rose-50 p-2.5 rounded-lg border border-rose-200 text-center">
+                    <i class="fa-solid fa-triangle-exclamation mr-1"></i> Password yang Anda masukkan salah!
+                </div>
+
+                <button type="submit" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-extrabold py-2.5 rounded-xl transition shadow text-xs flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-right-to-bracket"></i> Masuk Mode Pengurus
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Admin Panel Modal -->
+    <div id="admin-panel-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-2 sm:p-4 hidden overflow-y-auto">
+        <div class="bg-rtcream-50 rounded-2xl max-w-5xl w-full max-h-[90vh] flex flex-col border border-rtcream-300 shadow-2xl overflow-hidden my-auto">
+            <!-- Modal Header -->
+            <div class="bg-rtgreen-900 text-rtcream-50 p-4 flex items-center justify-between border-b border-rtgold-500/30">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-rtgold-500 text-rtgreen-950 rounded-lg flex items-center justify-center font-bold text-sm">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-extrabold text-sm sm:text-base leading-tight">Panel Pengaturan Pengurus RT 05</h3>
+                        <p class="text-[10px] text-rtcream-200">Kelola Data Warga, Iuran, Keuangan, & Program Kerja</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminPanelModal()" class="text-rtcream-200 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="bg-rtcream-200 border-b border-rtcream-300 flex overflow-x-auto text-xs font-bold">
+                <button id="tab-btn-datawarga" onclick="switchAdminTab('datawarga')" class="flex-1 py-3 px-3 text-rtgreen-900 border-b-2 border-rtgreen-800 bg-white flex items-center justify-center gap-1.5 whitespace-nowrap">
+                    <i class="fa-solid fa-users"></i> Data Warga & Cetak PDF
+                </button>
+                <button id="tab-btn-iuran" onclick="switchAdminTab('iuran')" class="flex-1 py-3 px-3 text-slate-600 border-b-2 border-transparent flex items-center justify-center gap-1.5 whitespace-nowrap">
+                    <i class="fa-solid fa-receipt"></i> Rekap Transfer Iuran
+                </button>
+                <button id="tab-btn-keuangan" onclick="switchAdminTab('keuangan')" class="flex-1 py-3 px-3 text-slate-600 border-b-2 border-transparent flex items-center justify-center gap-1.5 whitespace-nowrap">
+                    <i class="fa-solid fa-vault"></i> Input Keuangan Kas
+                </button>
+                <button id="tab-btn-setting" onclick="switchAdminTab('setting')" class="flex-1 py-3 px-3 text-slate-600 border-b-2 border-transparent flex items-center justify-center gap-1.5 whitespace-nowrap">
+                    <i class="fa-solid fa-gear"></i> Edit Profil, Program & Rekening
+                </button>
+            </div>
+
+            <!-- Modal Content Area -->
+            <div class="p-4 sm:p-6 overflow-y-auto flex-1 space-y-4">
+                
+                <!-- TAB 1: Data Warga & Cetak PDF -->
+                <div id="admin-tab-datawarga" class="space-y-4">
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-3 bg-white p-3.5 rounded-xl border border-rtcream-300">
+                        <div class="flex flex-1 items-center gap-2 w-full">
+                            <input type="text" id="adm-search-warga" oninput="renderDataWargaAdmin()" placeholder="Cari nama KK, anggota, NIK, HP, atau rumah..." class="w-full px-3 py-1.5 rounded-lg border border-rtcream-300 text-xs">
+                            <select id="adm-filter-status" onchange="renderDataWargaAdmin()" class="px-2.5 py-1.5 rounded-lg border border-rtcream-300 text-xs bg-white">
+                                <option value="semua">Semua Status</option>
+                                <option value="Tetap">Warga Tetap</option>
+                                <option value="Kontrak">Kontrak</option>
+                            </select>
+                        </div>
+                        <button onclick="printDataWargaPDF()" class="bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 text-xs font-bold px-3.5 py-2 rounded-xl transition flex items-center gap-1.5 whitespace-nowrap shadow">
+                            <i class="fa-solid fa-print"></i> Cetak PDF Data Warga
+                        </button>
+                    </div>
+
+                    <div class="bg-white rounded-xl border border-rtcream-300 overflow-x-auto shadow-sm">
+                        <table class="w-full text-xs text-left border-collapse">
+                            <thead>
+                                <tr class="bg-rtcream-100 text-rtgreen-950 font-bold border-b border-rtcream-300">
+                                    <th class="p-2.5 text-center">No</th>
+                                    <th class="p-2.5">Kepala Keluarga</th>
+                                    <th class="p-2.5">NIK / KK</th>
+                                    <th class="p-2.5">Alamat Rumah</th>
+                                    <th class="p-2.5">Status</th>
+                                    <th class="p-2.5">Anggota Keluarga</th>
+                                    <th class="p-2.5 text-center">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adm-table-warga-body" class="divide-y divide-rtcream-200">
+                                <!-- Dynamic Resident Rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 2: Rekap Transfer Iuran -->
+                <div id="admin-tab-iuran" class="hidden space-y-4">
+                    <div class="bg-white p-4 rounded-xl border border-rtcream-300 flex items-center justify-between">
+                        <h4 class="font-bold text-rtgreen-900 text-xs"><i class="fa-solid fa-list-check text-rtgold-600 mr-1"></i> Daftar Laporan Transfer Iuran Warga</h4>
+                        <span class="text-[10px] bg-rtcream-200 px-2.5 py-0.5 rounded-full font-bold text-rtgreen-950">Laporan Masuk</span>
+                    </div>
+
+                    <div class="bg-white rounded-xl border border-rtcream-300 overflow-x-auto shadow-sm">
+                        <table class="w-full text-xs text-left border-collapse">
+                            <thead>
+                                <tr class="bg-rtcream-100 text-rtgreen-950 font-bold border-b border-rtcream-300">
+                                    <th class="p-2.5 text-center">No</th>
+                                    <th class="p-2.5">Nama Warga</th>
+                                    <th class="p-2.5">Blok / Rumah</th>
+                                    <th class="p-2.5">Bulan Iuran</th>
+                                    <th class="p-2.5">Nominal</th>
+                                    <th class="p-2.5 text-center">Bukti Transfer</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adm-table-iuran-body" class="divide-y divide-rtcream-200">
+                                <!-- Dynamic Iuran Rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 3: Input Keuangan Kas -->
+                <div id="admin-tab-keuangan" class="hidden space-y-4">
+                    <div class="bg-white p-4 sm:p-5 rounded-2xl border border-rtcream-300 space-y-4">
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 pb-3 border-b border-rtcream-200">
+                            <div>
+                                <h4 class="font-extrabold text-rtgreen-900 text-sm">Catat Pemasukan / Pengeluaran Kas RT</h4>
+                                <p class="text-[11px] text-slate-500">Input transaksi kas baru untuk memperbarui laporan keuangan otomatis.</p>
+                            </div>
+                            <button onclick="printLaporanKeuanganPDF()" class="bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-bold px-3.5 py-2 rounded-xl transition text-xs shadow flex items-center gap-1.5">
+                                <i class="fa-solid fa-file-pdf text-rtgold-400"></i> Cetak PDF Keuangan
+                            </button>
+                        </div>
+
+                        <form onsubmit="handleAdminAddTransaksi(event)" class="space-y-3">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Jenis Transaksi *</label>
+                                    <select id="adm-trx-jenis" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs bg-white">
+                                        <option value="pemasukan">Pemasukan (+)</option>
+                                        <option value="pengeluaran">Pengeluaran (-)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nominal (Rp) *</label>
+                                    <input type="number" id="adm-trx-nominal" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Contoh: 150000">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Uraian Transaksi *</label>
+                                <input type="text" id="adm-trx-uraian" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Contoh: Pembelian lampu jalan LED Blok F">
+                            </div>
+
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Tanggal Transaksi *</label>
+                                <input type="date" id="adm-trx-tanggal" required class="w-full px-3.5 py-2 rounded-xl border border-rtcream-300 text-xs bg-white">
+                            </div>
+
+                            <button type="submit" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-bold py-2.5 rounded-xl transition text-xs shadow flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-plus-circle"></i> Simpan Catatan Keuangan
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Filter & Rekap Table Admin -->
+                    <div class="bg-white p-4 rounded-2xl border border-rtcream-300 space-y-3">
+                        <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
+                            <h4 class="font-extrabold text-rtgreen-900 text-xs flex items-center gap-1">
+                                <i class="fa-solid fa-filter text-rtgold-600"></i> Rekap & Filter Laporan Keuangan
+                            </h4>
+                            <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+                                <input type="text" id="adm-trx-search" oninput="renderKeuanganAdminTable()" placeholder="Cari uraian..." class="px-2.5 py-1 rounded-lg border border-rtcream-300 text-xs flex-1">
+                                <select id="adm-trx-filter-bulan" onchange="renderKeuanganAdminTable()" class="px-2 py-1 rounded-lg border border-rtcream-300 text-xs bg-white">
+                                    <option value="semua">Semua Bulan</option>
+                                    <option value="01">Januari</option>
+                                    <option value="02">Februari</option>
+                                    <option value="03">Maret</option>
+                                    <option value="04">April</option>
+                                    <option value="05">Mei</option>
+                                    <option value="06">Juni</option>
+                                    <option value="07">Juli</option>
+                                    <option value="08">Agustus</option>
+                                    <option value="09">September</option>
+                                    <option value="10">Oktober</option>
+                                    <option value="11">November</option>
+                                    <option value="12">Desember</option>
+                                </select>
+                                <select id="adm-trx-filter-tahun" onchange="renderKeuanganAdminTable()" class="px-2 py-1 rounded-lg border border-rtcream-300 text-xs bg-white">
+                                    <option value="2026">2026</option>
+                                    <option value="semua">Semua Tahun</option>
+                                </select>
+                                <select id="adm-trx-filter-kategori" onchange="renderKeuanganAdminTable()" class="px-2 py-1 rounded-lg border border-rtcream-300 text-xs bg-white">
+                                    <option value="semua">Semua Transaksi</option>
+                                    <option value="pemasukan">Pemasukan</option>
+                                    <option value="pengeluaran">Pengeluaran</option>
+                                </select>
+                                <button onclick="resetFilterKeuangan()" class="p-1 text-slate-500 hover:text-rtgreen-900 text-xs" title="Reset Filter">
+                                    <i class="fa-solid fa-rotate-left"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Mini Rekap Box -->
+                        <div class="grid grid-cols-3 gap-2 bg-rtcream-50 p-2.5 rounded-xl border border-rtcream-200 text-center text-xs">
+                            <div>
+                                <p class="text-[10px] text-slate-500 font-semibold">Pemasukan Rekap</p>
+                                <p class="font-extrabold text-emerald-700 text-xs" id="adm-rekap-pemasukan">+Rp 0</p>
+                            </div>
+                            <div>
+                                <p class="text-[10px] text-slate-500 font-semibold">Pengeluaran Rekap</p>
+                                <p class="font-extrabold text-rose-700 text-xs" id="adm-rekap-pengeluaran">-Rp 0</p>
+                            </div>
+                            <div>
+                                <p class="text-[10px] text-slate-500 font-semibold">Saldo Rekap</p>
+                                <p class="font-extrabold text-rtgreen-900 text-xs" id="adm-rekap-saldo">Rp 0</p>
+                            </div>
+                        </div>
+
+                        <div class="rounded-xl border border-rtcream-300 overflow-x-auto">
+                            <table class="w-full text-xs text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-rtcream-100 text-rtgreen-950 font-bold border-b border-rtcream-300">
+                                        <th class="p-2 text-center">No</th>
+                                        <th class="p-2">Tanggal</th>
+                                        <th class="p-2">Uraian Keterangan</th>
+                                        <th class="p-2 text-center">Jenis</th>
+                                        <th class="p-2 text-right">Nominal</th>
+                                        <th class="p-2 text-center">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="adm-table-keuangan-body" class="divide-y divide-rtcream-200">
+                                    <!-- Dynamic Transaction Rows -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: Edit Profil, Program & Rekening -->
+                <div id="admin-tab-setting" class="hidden space-y-4">
+                    <form onsubmit="handleSaveSettings(event)" class="bg-white p-4 sm:p-5 rounded-2xl border border-rtcream-300 space-y-4">
+                        <h4 class="font-extrabold text-rtgreen-900 text-sm border-b border-rtcream-200 pb-2">Pengaturan Profil RT, Visi Misi, Roadmap & Rekening</h4>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Deskripsi Profil Singkat RT 05</label>
+                            <textarea id="set-profile-text" rows="2" class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs"></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Teks Visi Pengurus (2026 – 2031)</label>
+                            <input type="text" id="set-visi-text" class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nama Bank / QRIS Iuran</label>
+                                <input type="text" id="set-bank-name" class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Nomor Rekening Kas RT</label>
+                                <input type="text" id="set-bank-no" class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Atas Nama Rekening</label>
+                            <input type="text" id="set-bank-an" class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-rtgreen-900 uppercase tracking-wider mb-1">Upload Gambar QR Code / QRIS Rekening Kas RT</label>
+                            <input type="file" id="set-qris-file" accept="image/*" onchange="previewSettingQris(event)" class="w-full px-3 py-1.5 rounded-xl border border-rtcream-300 text-xs bg-white">
+                            <div id="setting-qris-preview-container" class="mt-2 hidden">
+                                <p class="text-[10px] text-slate-500 mb-1">Pratinjau QR Code Baru:</p>
+                                <img id="setting-qris-preview" src="" alt="QR Preview" class="w-28 h-28 object-contain border rounded-xl p-1 bg-white">
+                            </div>
+                        </div>
+
+                        <div class="border-t border-rtcream-200 pt-3">
+                            <h5 class="font-bold text-rtgreen-900 text-xs mb-2">Ubah Password Pengurus</h5>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <input type="password" id="set-pass-new" class="px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Password Baru">
+                                <input type="password" id="set-pass-confirm" class="px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Konfirmasi Password Baru">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-rtgold-600 hover:bg-rtgold-700 text-white font-extrabold py-2.5 rounded-xl transition text-xs shadow">
+                            Simpan Seluruh Pengaturan Profil & Password
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="bg-rtcream-100 p-3 border-t border-rtcream-300 flex items-center justify-between text-xs">
+                <span class="text-rtgreen-900 font-bold"><i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> Mode Pengurus Aktif</span>
+                <button onclick="handleLogoutAdmin()" class="bg-rose-100 hover:bg-rose-200 text-rose-800 font-bold px-3 py-1 rounded-lg transition text-xs flex items-center gap-1">
+                    <i class="fa-solid fa-right-from-bracket"></i> Keluar Admin
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: Upload Aktivitas Modal -->
+    <div id="upload-aktivitas-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 border border-rtcream-300 shadow-2xl space-y-4 relative">
+            <button onclick="closeUploadAktivitasModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <h3 class="text-base font-extrabold text-rtgreen-900">Upload Foto & Kegiatan Warga Baru</h3>
+
+            <form onsubmit="handleUploadAktivitas(event)" class="space-y-3">
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Judul Kegiatan *</label>
+                    <input type="text" id="akt-input-judul" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Contoh: Senam Sehat Bersama Ibu-Ibu PKK">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Kategori *</label>
+                        <select id="akt-input-kategori" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs bg-white">
+                            <option value="olahraga">Olahraga</option>
+                            <option value="sosial">Sosial & Keagamaan</option>
+                            <option value="kebersihan">Gotong Royong</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Waktu / Tanggal *</label>
+                        <input type="text" id="akt-input-waktu" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Minggu, 10 Ags 2026 (07.00)">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Lokasi Kegiatan *</label>
+                    <input type="text" id="akt-input-lokasi" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Contoh: Lapangan Serbaguna Villa Besakih">
+                </div>
+
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Deskripsi Singkat *</label>
+                    <textarea id="akt-input-deskripsi" rows="2" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Jelaskan ringkasan kegiatan..."></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Foto Dokumentasi *</label>
+                    <input type="file" accept="image/*" onchange="previewAktivitasFoto(event)" class="w-full px-3 py-1.5 rounded-xl border border-rtcream-300 text-xs bg-white">
+                    <div id="akt-foto-preview-container" class="mt-2 hidden">
+                        <img id="akt-foto-preview" src="" alt="Preview Foto" class="w-full h-32 object-cover rounded-xl border">
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-extrabold py-2.5 rounded-xl transition text-xs shadow">
+                    Publikasikan Kegiatan
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 4: Edit Warga Modal -->
+    <div id="modal-edit-warga" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 border border-rtcream-300 shadow-2xl space-y-4 relative">
+            <button onclick="closeEditWargaModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <h3 class="text-base font-extrabold text-rtgreen-900">Edit Data Warga</h3>
+
+            <form onsubmit="handleSaveEditWarga(event)" class="space-y-3">
+                <input type="hidden" id="edit-warga-id">
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Nama Kepala Keluarga *</label>
+                        <input type="text" id="edit-warga-nama" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">NIK KK *</label>
+                        <input type="number" id="edit-warga-nik" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Nomor KK *</label>
+                        <input type="number" id="edit-warga-kk" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Nomor WA *</label>
+                        <input type="tel" id="edit-warga-wa" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-3">
+                    <div class="col-span-2">
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Alamat Rumah *</label>
+                        <input type="text" id="edit-warga-rumah" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Status *</label>
+                        <select id="edit-warga-status" required class="w-full px-2 py-2 rounded-xl border border-rtcream-300 text-xs bg-white">
+                            <option value="Tetap">Tetap</option>
+                            <option value="Kontrak">Kontrak</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-extrabold py-2.5 rounded-xl transition text-xs shadow">
+                    Simpan Perubahan Data
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 5: Lapor Transfer Iuran Modal -->
+    <div id="modal-lapor-iuran" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 border border-rtcream-300 shadow-2xl space-y-4 relative">
+            <button onclick="closeModalLaporIuran()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <h3 class="text-base font-extrabold text-rtgreen-900 text-center">Lapor Bukti Transfer Iuran</h3>
+
+            <form onsubmit="handleUploadIuran(event)" class="space-y-3">
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Nama Kepala Keluarga *</label>
+                    <input type="text" id="iuran-input-nama" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Nama pengirim transfer...">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Blok / Rumah *</label>
+                        <input type="text" id="iuran-input-rumah" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="Contoh: Blok F No. 08">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Bulan Iuran *</label>
+                        <select id="iuran-input-bulan" required class="w-full px-2 py-2 rounded-xl border border-rtcream-300 text-xs bg-white">
+                            <option value="Januari 2026">Januari 2026</option>
+                            <option value="Februari 2026">Februari 2026</option>
+                            <option value="Maret 2026">Maret 2026</option>
+                            <option value="April 2026">April 2026</option>
+                            <option value="Mei 2026">Mei 2026</option>
+                            <option value="Juni 2026">Juni 2026</option>
+                            <option value="Juli 2026">Juli 2026</option>
+                            <option value="Agustus 2026">Agustus 2026</option>
+                            <option value="September 2026">September 2026</option>
+                            <option value="Oktober 2026">Oktober 2026</option>
+                            <option value="November 2026">November 2026</option>
+                            <option value="Desember 2026">Desember 2026</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Nominal Transfer (Rp) *</label>
+                    <input type="number" id="iuran-input-nominal" required class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="50000">
+                </div>
+
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">Upload Struk / Bukti Transfer *</label>
+                    <input type="file" accept="image/*" onchange="previewIuranFoto(event)" class="w-full px-3 py-1.5 rounded-xl border border-rtcream-300 text-xs bg-white">
+                    <div id="iuran-foto-preview-container" class="mt-2 hidden">
+                        <img id="iuran-foto-preview" src="" alt="Struk Transfer" class="w-full h-28 object-contain border rounded-xl p-1 bg-rtcream-50">
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-extrabold py-2.5 rounded-xl transition text-xs shadow">
+                    Kirim Bukti Transfer
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 6: Config Google Script Modal -->
+    <div id="config-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 border border-rtcream-300 shadow-2xl space-y-4 relative">
+            <button onclick="closeConfigModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <h3 class="text-base font-extrabold text-rtgreen-900 text-center">Pengaturan Database Google Sheets</h3>
+
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-[11px] font-bold text-rtgreen-900 uppercase mb-1">URL Web App Google Apps Script</label>
+                    <input type="url" id="gs-url-input" class="w-full px-3 py-2 rounded-xl border border-rtcream-300 text-xs" placeholder="https://script.google.com/macros/s/.../exec">
+                </div>
+                <button onclick="saveGSConfig()" class="w-full bg-rtgreen-800 hover:bg-rtgreen-900 text-rtcream-50 font-extrabold py-2.5 rounded-xl transition text-xs shadow">
+                    Simpan URL Endpoint
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRINTABLE CONTAINER 1: Kependudukan -->
+    <div id="printable-pdf-container" class="hidden p-8 bg-white text-slate-900">
+        <!-- Generated Dynamically via JS for Print -->
+    </div>
+
+    <!-- PRINTABLE CONTAINER 2: Keuangan Kas -->
+    <div id="printable-pdf-keuangan-container" class="hidden p-8 bg-white text-slate-900">
+        <div class="border-b-4 border-rtgreen-900 pb-4 mb-6 flex items-center justify-between">
+            <div>
+                <h1 class="text-xl font-extrabold uppercase text-rtgreen-950">Laporan Rekapitulasi Keuangan Kas RT 05 / RW 013</h1>
+                <p class="text-xs text-slate-600 font-medium">Purigading Villa Besakih, Kel. Jatimelati, Kec. Pondok Melati, Kota Bekasi</p>
+            </div>
+            <div class="text-right text-xs">
+                <p class="font-bold text-rtgreen-900">TRANSPARANSI KAS RT</p>
+                <p class="text-slate-500" id="pdf-keuangan-print-date">Tanggal: -</p>
+            </div>
+        </div>
+
+        <div class="flex gap-4 mb-6 text-xs text-center border p-3 rounded-lg bg-slate-50">
+            <div class="flex-1"><p class="text-slate-500">Total Pemasukan</p><p class="text-base font-extrabold text-emerald-700" id="pdf-keuangan-pemasukan">+Rp 0</p></div>
+            <div class="flex-1"><p class="text-slate-500">Total Pengeluaran</p><p class="text-base font-extrabold text-rose-700" id="pdf-keuangan-pengeluaran">-Rp 0</p></div>
+            <div class="flex-1"><p class="text-slate-500">Saldo Akhir Kas</p><p class="text-base font-extrabold text-rtgreen-900" id="pdf-keuangan-saldo">Rp 0</p></div>
+        </div>
+
+        <table class="w-full text-xs text-left border-collapse border border-slate-300 mb-8">
+            <thead>
+                <tr class="bg-slate-200 text-slate-800 font-bold border-b border-slate-300">
+                    <th class="p-2 border">No</th>
+                    <th class="p-2 border">Tanggal</th>
+                    <th class="p-2 border">Uraian / Keterangan</th>
+                    <th class="p-2 border">Jenis</th>
+                    <th class="p-2 border text-right">Nominal</th>
+                </tr>
+            </thead>
+            <tbody id="pdf-keuangan-table-body">
+                <!-- PDF Financial Rows -->
+            </tbody>
+        </table>
+
+        <div class="mt-12 flex justify-between items-end text-xs pt-8 border-t border-slate-300">
+            <div>
+                <p>Mengetahui,</p>
+                <p class="font-bold mt-12 text-slate-800">Rusdi</p>
+                <p class="text-slate-500">Bendahara RT 05</p>
+            </div>
+            <div class="text-right">
+                <p>Bekasi, <span id="pdf-keuangan-footer-date">-</span></p>
+                <p class="font-bold mt-12 text-slate-800">Hery Jauhari S.Sos.MM.</p>
+                <p class="text-slate-500">Ketua RT 05 RW 013</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let GS_ENDPOINT_URL = localStorage.getItem('rt05_gs_endpoint') || '';
+        let ADMIN_PASSWORD = localStorage.getItem('rt05_admin_pass') || 'admin123';
+        let isAdminLoggedIn = localStorage.getItem('rt05_is_admin') === 'true';
+
+        let defaultSettings = {
+            profile: "RT 05 / RW 013 Purigading Villa Besakih bertekad membangun lingkungan perumahan yang aman, bersih, tertib, serta mengedepankan asas kekeluargaan dan keterbukaan informasi bagi seluruh warga.",
+            visi: "Terwujudnya lingkungan RT 05 Purigading Villa Besakih yang Rukun, Aman, Sejahtera, Asri, dan Transparan Berbasis Digital.",
+            bankName: "BANK MANDIRI / QRIS RT 05",
+            bankNo: "156-00-1234567-8",
+            bankAn: "a.n Kas RT 05 Villa Besakih (Bendahara: Rusdi)",
+            qrisImg: ""
+        };
+
+        let appSettings = JSON.parse(localStorage.getItem('rt05_app_settings')) || defaultSettings;
+        let uploadedSettingQrisBase64 = '';
+
+        let defaultRoadmap = [
+            { tahun: "2026", judul: "Digitalisasi & Sensus", ket: "Peluncuran portal web RT, pendataan ulang warga, & transparansi keuangan." },
+            { tahun: "2027", judul: "Penataan Taman & Sarpras", ket: "Peremajaan fasilitas umum, penerangan jalan LED, & ruang terbuka hijau." },
+            { tahun: "2028", judul: "Keamanan Pintar", ket: "Pemasangan CCTV terpadu & koordinasi portal keamanan 24 jam." },
+            { tahun: "2029 - 2031", judul: "Kemandirian Warga", ket: "Program bank sampah mandiri, UMKM warga, & event tahunan kebersamaan." }
+        ];
+
+        let defaultProgram = [
+            { judul: "Transparansi Kas Digital", kat: "Keuangan", ket: "Laporan keuangan kas RT diperbarui setiap minggu di website resmi." },
+            { judul: "Kerja Bakti & Penghijauan", kat: "Lingkungan", ket: "Gotong royong rutin pembersihan saluran air got dan perapihan taman." },
+            { judul: "Posyandu & Lansia Sehat", kat: "Kesehatan", ket: "Pemeriksaan kesehatan gratis balita & lansia bekerja sama dengan Puskesmas." }
+        ];
+
+        let roadmapData = JSON.parse(localStorage.getItem('rt05_roadmap_data')) || defaultRoadmap;
+        let programData = JSON.parse(localStorage.getItem('rt05_program_data')) || defaultProgram;
+
+        let defaultResidents = [
+            { 
+                id: 101, 
+                nama: 'Hery Jauhari S.Sos.MM.', 
+                nik: '3275011203750001', 
+                kk: '3275011203750010', 
+                rumah: 'Blok H 8 No. 01', 
+                status: 'Tetap', 
+                gender: 'Laki-laki', 
+                hp: '081311530954',
+                anggota: [
+                    { nama: 'Istri Hery Jauhari', nik: '3275015503800001', gender: 'Perempuan', hubungan: 'Istri', umur: '42' },
+                    { nama: 'Anak Pertama', nik: '3275011005050001', gender: 'Laki-laki', hubungan: 'Anak', umur: '18' }
+                ]
+            },
+            { 
+                id: 102, 
+                nama: 'Hari Fitriana', 
+                nik: '3275011405800002', 
+                kk: '3275011405800020', 
+                rumah: 'Blok F No. 03', 
+                status: 'Tetap', 
+                gender: 'Laki-laki', 
+                hp: '087868504849',
+                anggota: [
+                    { nama: 'Istri Hari Fitriana', nik: '3275014806820002', gender: 'Perempuan', hubungan: 'Istri', umur: '40' }
+                ]
+            },
+            { 
+                id: 103, 
+                nama: 'Rusdi', 
+                nik: '3275012008780003', 
+                kk: '3275012008780030', 
+                rumah: 'Blok F No. 12', 
+                status: 'Tetap', 
+                gender: 'Laki-laki', 
+                hp: '081599887766',
+                anggota: []
+            }
+        ];
+
+        let residentData = JSON.parse(localStorage.getItem('rt05_resident_data')) || defaultResidents;
+        let transaksiData = JSON.parse(localStorage.getItem('rt05_transaksi_data')) || [
+            { id: 1, tgl: '2026-01-20', uraian: 'Iuran Warga Bulan Januari', jenis: 'pemasukan', nominal: 3100000 },
+            { id: 2, tgl: '2026-02-22', uraian: 'Iuran Warga Bulan Februari', jenis: 'pemasukan', nominal: 3250000 },
+            { id: 3, tgl: '2026-03-20', uraian: 'Iuran Warga Bulan Maret', jenis: 'pemasukan', nominal: 3300000 },
+            { id: 4, tgl: '2026-04-21', uraian: 'Iuran Warga Bulan April', jenis: 'pemasukan', nominal: 3150000 },
+            { id: 5, tgl: '2026-05-25', uraian: 'Iuran Warga Bulan Mei', jenis: 'pemasukan', nominal: 3400000 },
+            { id: 6, tgl: '2026-06-20', uraian: 'Iuran Warga Bulan Juni', jenis: 'pemasukan', nominal: 3200000 },
+            { id: 7, tgl: '2026-07-28', uraian: 'Iuran Kas Warga Bulan Juli (68 KK)', jenis: 'pemasukan', nominal: 3400000 },
+            { id: 8, tgl: '2026-07-25', uraian: 'Honorarium Kebersihan & Keamanan', jenis: 'pengeluaran', nominal: 1500000 }
+        ];
+        let iuranReportsData = JSON.parse(localStorage.getItem('rt05_iuran_reports')) || [];
+
+        let defaultAktivitas = [
+            {
+                id: 1,
+                judul: 'Gotong Royong & Kerja Bakti Kebersihan Saluran Got',
+                kategori: 'kebersihan',
+                lokasi: 'Seluruh Gang Purigading Villa Besakih',
+                waktu: 'Minggu, 02 Ags 2026 (07.00 WIB)',
+                deskripsi: 'Kerja bakti pembersihan saluran air dan perapihan tanaman umum menjelang musim hujan dan persiapan HUT RI.',
+                foto: 'https://placehold.co/600x400/166534/ffffff?text=Gotong+Royong+Warga'
+            },
+            {
+                id: 2,
+                judul: 'Turnamen Bulutangkis Antar Blok RT 05',
+                kategori: 'olahraga',
+                lokasi: 'Lapangan Olahraga Villa Besakih',
+                waktu: 'Sabtu & Minggu, 08 - 09 Ags 2026',
+                deskripsi: 'Pertandingan bulutangkis ganda putra & ganda campuran mempererat tali silaturahmi antar warga.',
+                foto: 'https://placehold.co/600x400/166534/ffffff?text=Turnamen+Bulutangkis'
+            },
+            {
+                id: 3,
+                judul: 'Pengajian Rutin & Silaturahmi Bulanan Warga',
+                kategori: 'sosial',
+                lokasi: 'Balai Warga RT 05 / Masjid Villa Besakih',
+                waktu: 'Jumat Malam, 14 Ags 2026 (19.30 WIB)',
+                deskripsi: 'Pengajian bulanan dilanjutkan dengan diskusi program kerja pengurus RT 05 bersama warga.',
+                foto: 'https://placehold.co/600x400/166534/ffffff?text=Pengajian+Warga'
+            }
+        ];
+
+        let aktivitasData = JSON.parse(localStorage.getItem('rt05_aktivitas_data')) || defaultAktivitas;
+
+        // Chart Instances
+        let genderChartInstance = null;
+        let statusWargaChartInstance = null;
+        let keuanganChartInstance = null;
+        let iuranBulanChartInstance = null;
+
+        function showToast(message) {
+            let container = document.getElementById('toast-container');
+            if (!container) {
+                container = document.createElement('div');
+                container.id = 'toast-container';
+                container.className = 'fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none';
+                document.body.appendChild(container);
+            }
+            const toast = document.createElement('div');
+            toast.className = 'bg-rtgreen-900 text-rtcream-100 px-4 py-3 rounded-xl shadow-2xl border border-rtgold-400 text-xs font-bold flex items-center gap-2 transition-all duration-300 transform translate-y-4 opacity-0 pointer-events-auto';
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-rtgold-400 text-sm"></i> <span>${message}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.classList.remove('translate-y-4', 'opacity-0');
+            }, 10);
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        }
+
+        function handleAdminAuthClick() {
+            if (isAdminLoggedIn) openAdminPanelModal();
+            else openAdminLoginModal();
+        }
+
+        function openAdminLoginModal() {
+            const modal = document.getElementById('admin-login-modal');
+            const err = document.getElementById('admin-login-error');
+            if (modal) modal.classList.remove('hidden');
+            if (err) err.classList.add('hidden');
+        }
+
+        function closeAdminLoginModal() {
+            const modal = document.getElementById('admin-login-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function openAdminPanelModal() {
+            if (!isAdminLoggedIn) { openAdminLoginModal(); return; }
+            const modal = document.getElementById('admin-panel-modal');
+            if (modal) modal.classList.remove('hidden');
+            switchAdminTab('datawarga');
+        }
+
+        function closeAdminPanelModal() {
+            const modal = document.getElementById('admin-panel-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function openAdminPanelTab(tabName) {
+            if (!isAdminLoggedIn) { openAdminLoginModal(); return; }
+            openAdminPanelModal();
+            switchAdminTab(tabName);
+        }
+
+        function updateAdminUI() {
+            const navTxt = document.getElementById('nav-login-txt');
+            const mobileTxt = document.getElementById('mobile-login-txt');
+            const adminOnlyElems = document.querySelectorAll('.admin-only');
+
+            if (isAdminLoggedIn) {
+                if (navTxt) navTxt.innerText = 'Panel Pengurus';
+                if (mobileTxt) mobileTxt.innerText = 'Panel';
+                adminOnlyElems.forEach(el => el.classList.remove('hidden'));
+            } else {
+                if (navTxt) navTxt.innerText = 'Login Pengurus';
+                if (mobileTxt) mobileTxt.innerText = 'Admin';
+                adminOnlyElems.forEach(el => el.classList.add('hidden'));
+            }
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const passInput = document.getElementById('admin-pass-input').value;
+            const errDiv = document.getElementById('admin-login-error');
+
+            if (passInput === ADMIN_PASSWORD) {
+                isAdminLoggedIn = true;
+                localStorage.setItem('rt05_is_admin', 'true');
+                closeAdminLoginModal();
+                updateAdminUI();
+                openAdminPanelModal();
+                document.getElementById('admin-pass-input').value = '';
+                showToast('Login Pengurus Berhasil!');
+            } else {
+                if (errDiv) errDiv.classList.remove('hidden');
+            }
+        }
+
+        function handleLogoutAdmin() {
+            isAdminLoggedIn = false;
+            localStorage.setItem('rt05_is_admin', 'false');
+            closeAdminPanelModal();
+            updateAdminUI();
+            showToast('Anda telah keluar dari mode Pengurus.');
+        }
+
+        function switchAdminTab(tabName) {
+            ['datawarga', 'iuran', 'keuangan', 'setting'].forEach(t => {
+                const el = document.getElementById(`admin-tab-${t}`);
+                const btn = document.getElementById(`tab-btn-${t}`);
+                if (el) el.classList.add('hidden');
+                if (btn) btn.className = 'flex-1 py-3 px-3 text-slate-600 border-b-2 border-transparent flex items-center justify-center gap-1.5 whitespace-nowrap';
+            });
+
+            const activeTab = document.getElementById(`admin-tab-${tabName}`);
+            const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+            if (activeTab) activeTab.classList.remove('hidden');
+            if (activeBtn) activeBtn.className = 'flex-1 py-3 px-3 text-rtgreen-900 border-b-2 border-rtgreen-800 bg-white flex items-center justify-center gap-1.5 font-bold whitespace-nowrap';
+
+            if (tabName === 'datawarga') renderDataWargaAdmin();
+            else if (tabName === 'iuran') renderIuranReportsAdmin();
+            else if (tabName === 'keuangan') renderKeuanganAdminTable();
+            else if (tabName === 'setting') loadSettingsIntoForm();
+        }
+
+        function renderProfileAndRoadmapUI() {
+            if (document.getElementById('display-profile-text')) {
+                document.getElementById('display-profile-text').innerText = appSettings.profile || defaultSettings.profile;
+            }
+            if (document.getElementById('display-visi-text')) {
+                document.getElementById('display-visi-text').innerText = appSettings.visi || defaultSettings.visi;
+            }
+            if (document.getElementById('display-bank-name')) {
+                document.getElementById('display-bank-name').innerText = appSettings.bankName || defaultSettings.bankName;
+            }
+            if (document.getElementById('display-bank-no')) {
+                document.getElementById('display-bank-no').innerText = appSettings.bankNo || defaultSettings.bankNo;
+            }
+            if (document.getElementById('display-bank-an')) {
+                document.getElementById('display-bank-an').innerText = appSettings.bankAn || defaultSettings.bankAn;
+            }
+
+            const qrisImgEl = document.getElementById('display-qris-img');
+            if (qrisImgEl) {
+                qrisImgEl.src = appSettings.qrisImg || 'https://placehold.co/400x400/166534/ffffff?text=QRIS+IURAN+RT+05';
+            }
+
+            const roadmapContainer = document.getElementById('display-roadmap-container');
+            if (roadmapContainer) {
+                roadmapContainer.innerHTML = '';
+                roadmapData.forEach(item => {
+                    const card = document.createElement('div');
+                    card.className = 'bg-rtcream-50 p-4 rounded-xl border border-rtcream-300/80 shadow-sm';
+                    card.innerHTML = `
+                        <span class="text-[10px] font-extrabold bg-rtgold-500 text-rtgreen-950 px-2 py-0.5 rounded-full uppercase">${item.tahun}</span>
+                        <h4 class="font-extrabold text-rtgreen-900 text-sm mt-2">${item.judul}</h4>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">${item.ket}</p>
+                    `;
+                    roadmapContainer.appendChild(card);
+                });
+            }
+
+            const programContainer = document.getElementById('display-program-container');
+            if (programContainer) {
+                programContainer.innerHTML = '';
+                programData.forEach(prog => {
+                    const card = document.createElement('div');
+                    card.className = 'bg-rtcream-50 p-4 rounded-xl border border-rtcream-300 shadow-sm hover:shadow transition';
+                    card.innerHTML = `
+                        <span class="text-[10px] font-extrabold bg-rtgreen-800 text-rtcream-100 px-2 py-0.5 rounded-full uppercase">${prog.kat}</span>
+                        <h4 class="font-extrabold text-rtgreen-900 text-sm mt-2">${prog.judul}</h4>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">${prog.ket}</p>
+                    `;
+                    programContainer.appendChild(card);
+                });
+            }
+        }
+
+        function loadSettingsIntoForm() {
+            if (document.getElementById('set-profile-text')) document.getElementById('set-profile-text').value = appSettings.profile || '';
+            if (document.getElementById('set-visi-text')) document.getElementById('set-visi-text').value = appSettings.visi || '';
+            if (document.getElementById('set-bank-name')) document.getElementById('set-bank-name').value = appSettings.bankName || '';
+            if (document.getElementById('set-bank-no')) document.getElementById('set-bank-no').value = appSettings.bankNo || '';
+            if (document.getElementById('set-bank-an')) document.getElementById('set-bank-an').value = appSettings.bankAn || '';
+            
+            const prevContainer = document.getElementById('setting-qris-preview-container');
+            const prevImg = document.getElementById('setting-qris-preview');
+            if (appSettings.qrisImg && prevContainer && prevImg) {
+                prevImg.src = appSettings.qrisImg;
+                prevContainer.classList.remove('hidden');
+            }
+        }
+
+        function previewSettingQris(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function (evt) {
+                    uploadedSettingQrisBase64 = evt.target.result;
+                    const imgEl = document.getElementById('setting-qris-preview');
+                    const container = document.getElementById('setting-qris-preview-container');
+                    if (imgEl && container) {
+                        imgEl.src = uploadedSettingQrisBase64;
+                        container.classList.remove('hidden');
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function handleSaveSettings(e) {
+            e.preventDefault();
+            appSettings.profile = document.getElementById('set-profile-text').value;
+            appSettings.visi = document.getElementById('set-visi-text').value;
+            appSettings.bankName = document.getElementById('set-bank-name').value;
+            appSettings.bankNo = document.getElementById('set-bank-no').value;
+            appSettings.bankAn = document.getElementById('set-bank-an').value;
+
+            if (uploadedSettingQrisBase64) {
+                appSettings.qrisImg = uploadedSettingQrisBase64;
+            }
+
+            const p1 = document.getElementById('set-pass-new').value;
+            const p2 = document.getElementById('set-pass-confirm').value;
+
+            if (p1 || p2) {
+                if (p1 === p2 && p1.length >= 4) {
+                    ADMIN_PASSWORD = p1;
+                    localStorage.setItem('rt05_admin_pass', p1);
+                    document.getElementById('set-pass-new').value = '';
+                    document.getElementById('set-pass-confirm').value = '';
+                    showToast('Password Pengurus Berhasil Diperbarui!');
+                } else {
+                    showToast('Password baru tidak cocok atau kurang dari 4 karakter!');
+                    return;
+                }
+            }
+
+            localStorage.setItem('rt05_app_settings', JSON.stringify(appSettings));
+            renderProfileAndRoadmapUI();
+            showToast('Pengaturan Profil, Rekening & QRIS Berhasil Disimpan!');
+        }
+
+        function addFamilyMemberRow() {
+            const container = document.getElementById('family-members-container');
+            if (!container) return;
+            const index = container.children.length;
+
+            const div = document.createElement('div');
+            div.className = 'grid grid-cols-1 sm:grid-cols-12 gap-2 bg-rtcream-100 p-2.5 rounded-xl border border-rtcream-300 items-center text-xs';
+            div.innerHTML = `
+                <div class="sm:col-span-4">
+                    <input type="text" placeholder="Nama Anggota" required class="fam-nama w-full px-2.5 py-1.5 rounded-lg border border-rtcream-300">
+                </div>
+                <div class="sm:col-span-3">
+                    <input type="number" placeholder="NIK Anggota" required class="fam-nik w-full px-2.5 py-1.5 rounded-lg border border-rtcream-300">
+                </div>
+                <div class="sm:col-span-2">
+                    <select class="fam-gender w-full px-2 py-1.5 rounded-lg border border-rtcream-300 bg-white">
+                        <option value="Laki-laki">Laki-Laki</option>
+                        <option value="Perempuan">Perempuan</option>
+                    </select>
+                </div>
+                <div class="sm:col-span-2">
+                    <input type="text" placeholder="Hubungan (Istri/Anak)" class="fam-hub w-full px-2.5 py-1.5 rounded-lg border border-rtcream-300">
+                </div>
+                <div class="sm:col-span-1 text-center">
+                    <button type="button" onclick="removeFamilyRow(this)" class="p-1 text-rose-600 hover:bg-rose-100 rounded-lg">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            `;
+            container.appendChild(div);
+        }
+
+        function removeFamilyRow(btn) {
+            btn.closest('.grid').remove();
+        }
+
+        function handleFormPendataan(e) {
+            e.preventDefault();
+            const btn = document.getElementById('btn-submit-warga');
+            const msgDiv = document.getElementById('warga-status-msg');
+
+            btn.disabled = true;
+            btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Menyimpan Data...`;
+
+            const famContainer = document.getElementById('family-members-container');
+            const anggotaArr = [];
+            if (famContainer) {
+                const rows = famContainer.querySelectorAll('.grid');
+                rows.forEach(r => {
+                    const nama = r.querySelector('.fam-nama')?.value;
+                    const nik = r.querySelector('.fam-nik')?.value;
+                    const gender = r.querySelector('.fam-gender')?.value;
+                    const hub = r.querySelector('.fam-hub')?.value;
+                    if (nama && nik) {
+                        anggotaArr.push({ nama, nik, gender, hubungan: hub || 'Anggota' });
+                    }
+                });
+            }
+
+            const newResident = {
+                id: Date.now(),
+                nama: document.getElementById('warga-nama').value,
+                nik: document.getElementById('warga-nik').value,
+                kk: document.getElementById('warga-kk').value,
+                hp: document.getElementById('warga-wa').value,
+                rumah: document.getElementById('warga-rumah').value,
+                status: document.getElementById('warga-status').value,
+                gender: document.getElementById('warga-gender').value,
+                pekerjaan: document.getElementById('warga-pekerjaan').value,
+                anggota: anggotaArr
+            };
+
+            residentData.unshift(newResident);
+            localStorage.setItem('rt05_resident_data', JSON.stringify(residentData));
+
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.innerHTML = `<i class="fa-solid fa-address-card text-rtgold-400"></i> Kirim & Simpan Data Kependudukan`;
+                msgDiv.className = "text-xs p-3 rounded-xl bg-emerald-100 text-emerald-800 border border-emerald-200 block";
+                msgDiv.innerHTML = `<i class="fa-solid fa-circle-check"></i> Data Warga Baru & Anggota Keluarga Berhasil Disimpan!`;
+                
+                document.getElementById('form-pendataan').reset();
+                if (famContainer) famContainer.innerHTML = '';
+                
+                updateDemographicsUI();
+                renderDataWargaAdmin();
+                showToast('Data kependudukan warga berhasil tersimpan!');
+            }, 600);
+        }
+
+        function renderDataWargaAdmin() {
+            const tbody = document.getElementById('adm-table-warga-body');
+            if (!tbody) return;
+
+            const query = (document.getElementById('adm-search-warga')?.value || '').toLowerCase().trim();
+            const filterStatus = document.getElementById('adm-filter-status')?.value || 'semua';
+
+            const filtered = residentData.filter(w => {
+                const matchStatus = (filterStatus === 'semua' || w.status === filterStatus);
+                let matchSearch = (w.nama || '').toLowerCase().includes(query) ||
+                                  (w.nik || '').includes(query) ||
+                                  (w.kk || '').includes(query) ||
+                                  (w.hp || '').includes(query) ||
+                                  (w.rumah || '').toLowerCase().includes(query);
+
+                if (!matchSearch && w.anggota && Array.isArray(w.anggota)) {
+                    matchSearch = w.anggota.some(a => 
+                        (a.nama || '').toLowerCase().includes(query) ||
+                        (a.nik || '').includes(query)
+                    );
+                }
+                return matchStatus && matchSearch;
+            });
+
+            tbody.innerHTML = '';
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="7" class="p-4 text-center text-slate-500">Data warga tidak ditemukan.</td></tr>`;
+                return;
+            }
+
+            filtered.forEach((w, idx) => {
+                let famText = '-';
+                if (w.anggota && w.anggota.length > 0) {
+                    famText = w.anggota.map(a => `<div class="text-[11px]"><span class="font-bold">${a.nama}</span> (${a.hubungan || 'Anggota'})</div>`).join('');
+                }
+
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-rtcream-50 transition';
+                tr.innerHTML = `
+                    <td class="p-2.5 font-bold text-center">${idx + 1}</td>
+                    <td class="p-2.5">
+                        <div class="font-bold text-rtgreen-900">${w.nama}</div>
+                        <div class="text-[11px] text-slate-500 font-mono"><i class="fa-brands fa-whatsapp text-emerald-600 mr-1"></i>${w.hp || '-'}</div>
+                    </td>
+                    <td class="p-2.5 font-mono text-slate-700">
+                        <div>NIK: ${w.nik || '-'}</div>
+                        <div>KK: ${w.kk || '-'}</div>
+                    </td>
+                    <td class="p-2.5 font-semibold text-slate-800">${w.rumah}</td>
+                    <td class="p-2.5">
+                        <span class="${w.status === 'Tetap' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'} text-[10px] font-bold px-2 py-0.5 rounded-full">
+                            ${w.status}
+                        </span>
+                    </td>
+                    <td class="p-2.5">${famText}</td>
+                    <td class="p-2.5 text-center">
+                        <div class="flex items-center justify-center gap-1">
+                            <button onclick="openEditWargaModal(${w.id})" class="p-1.5 text-blue-600 hover:bg-blue-50 rounded-lg text-xs" title="Edit Data">
+                                <i class="fa-solid fa-pen-to-square"></i>
+                            </button>
+                            <button onclick="deleteWarga(${w.id})" class="p-1.5 text-rose-600 hover:bg-rose-50 rounded-lg text-xs" title="Hapus Data">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </button>
+                        </div>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function updateDemographicsUI() {
+            let totalKK = residentData.length;
+            let totalJiwa = 0;
+            let countLaki = 0;
+            let countPerempuan = 0;
+            let countTetap = 0;
+            let countKontrak = 0;
+
+            residentData.forEach(r => {
+                totalJiwa += 1;
+                if (r.gender === 'Laki-laki') countLaki++;
+                else countPerempuan++;
+
+                if (r.status === 'Tetap') countTetap++;
+                else countKontrak++;
+
+                if (r.anggota && Array.isArray(r.anggota)) {
+                    r.anggota.forEach(a => {
+                        totalJiwa += 1;
+                        if (a.gender === 'Perempuan') countPerempuan++;
+                        else countLaki++;
+                    });
+                }
+            });
+
+            if (document.getElementById('stat-total-kk')) document.getElementById('stat-total-kk').innerText = totalKK;
+            if (document.getElementById('stat-total-warga')) document.getElementById('stat-total-warga').innerText = totalJiwa;
+            let pctTetap = totalKK > 0 ? Math.round((countTetap / totalKK) * 100) : 0;
+            if (document.getElementById('stat-total-tetap')) document.getElementById('stat-total-tetap').innerText = `${countTetap} KK (${pctTetap}%)`;
+
+            if (document.getElementById('txt-total-jiwa-chart')) document.getElementById('txt-total-jiwa-chart').innerText = `${totalJiwa} Jiwa`;
+            if (document.getElementById('txt-total-kk-chart')) document.getElementById('txt-total-kk-chart').innerText = `${totalKK} KK`;
+
+            if (genderChartInstance) {
+                genderChartInstance.data.datasets[0].data = [countLaki, countPerempuan];
+                genderChartInstance.update();
+            }
+
+            if (statusWargaChartInstance) {
+                statusWargaChartInstance.data.datasets[0].data = [countTetap, countKontrak];
+                statusWargaChartInstance.update();
+            }
+        }
+
+        function getFilteredTransactions() {
+            const query = (document.getElementById('adm-trx-search')?.value || '').toLowerCase().trim();
+            const filterBulan = document.getElementById('adm-trx-filter-bulan')?.value || 'semua';
+            const filterTahun = document.getElementById('adm-trx-filter-tahun')?.value || 'semua';
+            const filterKat = document.getElementById('adm-trx-filter-kategori')?.value || 'semua';
+
+            if (!transaksiData || !Array.isArray(transaksiData)) return [];
+
+            return transaksiData.filter(trx => {
+                const matchSearch = !query || 
+                                    (trx.uraian && trx.uraian.toLowerCase().includes(query)) ||
+                                    (trx.tgl && trx.tgl.includes(query)) ||
+                                    (trx.nominal && trx.nominal.toString().includes(query));
+
+                const matchKat = (filterKat === 'semua' || trx.jenis === filterKat);
+
+                let matchDate = true;
+                if (trx.tgl) {
+                    const parts = trx.tgl.split('-');
+                    if (parts.length >= 2) {
+                        const trxY = parts[0];
+                        const trxM = parts[1];
+                        if (filterTahun !== 'semua' && trxY !== filterTahun) matchDate = false;
+                        if (filterBulan !== 'semua' && trxM !== filterBulan) matchDate = false;
+                    }
+                }
+                return matchSearch && matchKat && matchDate;
+            });
+        }
+
+        function resetFilterKeuangan() {
+            if (document.getElementById('adm-trx-search')) document.getElementById('adm-trx-search').value = '';
+            if (document.getElementById('adm-trx-filter-bulan')) document.getElementById('adm-trx-filter-bulan').value = 'semua';
+            if (document.getElementById('adm-trx-filter-tahun')) document.getElementById('adm-trx-filter-tahun').value = '2026';
+            if (document.getElementById('adm-trx-filter-kategori')) document.getElementById('adm-trx-filter-kategori').value = 'semua';
+            renderKeuanganAdminTable();
+        }
+
+        function renderKeuanganAdminTable() {
+            const tbody = document.getElementById('adm-table-keuangan-body');
+            if (!tbody) return;
+
+            const filteredList = getFilteredTransactions();
+            tbody.innerHTML = '';
+
+            let totalMasuk = 0;
+            let totalKeluar = 0;
+
+            if (filteredList.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="p-4 text-center text-slate-500">Tidak ada transaksi keuangan yang sesuai filter.</td></tr>`;
+            } else {
+                filteredList.forEach((trx, index) => {
+                    const isMasuk = trx.jenis === 'pemasukan';
+                    const nominal = parseInt(trx.nominal) || 0;
+                    if (isMasuk) totalMasuk += nominal;
+                    else totalKeluar += nominal;
+
+                    const tr = document.createElement('tr');
+                    tr.className = 'hover:bg-rtcream-50 transition';
+                    tr.innerHTML = `
+                        <td class="p-2.5 text-center font-bold">${index + 1}</td>
+                        <td class="p-2.5 font-mono text-slate-600">${trx.tgl || '-'}</td>
+                        <td class="p-2.5 font-semibold text-rtgreen-900">${trx.uraian || '-'}</td>
+                        <td class="p-2.5 text-center">
+                            <span class="${isMasuk ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'} text-[10px] font-bold px-2 py-0.5 rounded-full">
+                                ${isMasuk ? 'Pemasukan' : 'Pengeluaran'}
+                            </span>
+                        </td>
+                        <td class="p-2.5 text-right font-bold font-mono ${isMasuk ? 'text-emerald-700' : 'text-rose-700'}">
+                            ${isMasuk ? '+' : '-'}Rp ${nominal.toLocaleString('id-ID')}
+                        </td>
+                        <td class="p-2.5 text-center">
+                            <button onclick="deleteTransaksi(${trx.id})" class="p-1.5 text-rose-600 hover:bg-rose-50 rounded-lg text-xs" title="Hapus Transaksi">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </button>
+                        </td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            }
+
+            let saldoRekap = totalMasuk - totalKeluar;
+            if (document.getElementById('adm-rekap-pemasukan')) document.getElementById('adm-rekap-pemasukan').innerText = `+Rp ${totalMasuk.toLocaleString('id-ID')}`;
+            if (document.getElementById('adm-rekap-pengeluaran')) document.getElementById('adm-rekap-pengeluaran').innerText = `-Rp ${totalKeluar.toLocaleString('id-ID')}`;
+            if (document.getElementById('adm-rekap-saldo')) document.getElementById('adm-rekap-saldo').innerText = `Rp ${saldoRekap.toLocaleString('id-ID')}`;
+        }
+
+        function renderKeuanganTable() {
+            let totalMasuk = 0;
+            let totalKeluar = 0;
+            let monthlyIncome = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+
+            transaksiData.forEach(trx => {
+                const nominal = parseInt(trx.nominal) || 0;
+                if (trx.jenis === 'pemasukan') {
+                    totalMasuk += nominal;
+                    if (trx.tgl) {
+                        const parts = trx.tgl.split('-');
+                        if (parts.length >= 2) {
+                            const mIdx = parseInt(parts[1], 10) - 1;
+                            if (mIdx >= 0 && mIdx < 12) {
+                                monthlyIncome[mIdx] += nominal;
+                            }
+                        }
+                    }
+                } else {
+                    totalKeluar += nominal;
+                }
+            });
+
+            let saldoTotal = totalMasuk - totalKeluar;
+            if (document.getElementById('keuangan-saldo-txt')) document.getElementById('keuangan-saldo-txt').innerText = `Rp ${saldoTotal.toLocaleString('id-ID')}`;
+            if (document.getElementById('stat-saldo-rt')) document.getElementById('stat-saldo-rt').innerText = `Rp ${saldoTotal.toLocaleString('id-ID')}`;
+            if (document.getElementById('stat-pemasukan-txt')) document.getElementById('stat-pemasukan-txt').innerText = `+Rp ${totalMasuk.toLocaleString('id-ID')}`;
+            if (document.getElementById('stat-pengeluaran-txt')) document.getElementById('stat-pengeluaran-txt').innerText = `-Rp ${totalKeluar.toLocaleString('id-ID')}`;
+            if (document.getElementById('stat-iuran-count-txt')) document.getElementById('stat-iuran-count-txt').innerText = `${iuranReportsData.length} Laporan`;
+
+            if (keuanganChartInstance) {
+                keuanganChartInstance.data.datasets[0].data = [totalMasuk, totalKeluar];
+                keuanganChartInstance.update();
+            }
+
+            if (iuranBulanChartInstance) {
+                iuranBulanChartInstance.data.datasets[0].data = monthlyIncome;
+                iuranBulanChartInstance.update();
+            }
+        }
+
+        function deleteTransaksi(id) {
+            transaksiData = transaksiData.filter(t => t.id !== id);
+            localStorage.setItem('rt05_transaksi_data', JSON.stringify(transaksiData));
+            renderKeuanganTable();
+            renderKeuanganAdminTable();
+            showToast('Catatan transaksi berhasil dihapus!');
+        }
+
+        function handleAdminAddTransaksi(e) {
+            e.preventDefault();
+            const newTrx = {
+                id: Date.now(),
+                jenis: document.getElementById('adm-trx-jenis').value,
+                nominal: parseInt(document.getElementById('adm-trx-nominal').value) || 0,
+                uraian: document.getElementById('adm-trx-uraian').value,
+                tgl: document.getElementById('adm-trx-tanggal').value
+            };
+
+            transaksiData.unshift(newTrx);
+            localStorage.setItem('rt05_transaksi_data', JSON.stringify(transaksiData));
+            renderKeuanganTable();
+            renderKeuanganAdminTable();
+            showToast('Catatan transaksi keuangan berhasil disimpan!');
+            e.target.reset();
+        }
+
+        function printLaporanKeuanganPDF() {
+            try {
+                const pdfBody = document.getElementById('pdf-keuangan-table-body');
+                if (!pdfBody) {
+                    showToast('Area pencetakan PDF tidak ditemukan!');
+                    return;
+                }
+                pdfBody.innerHTML = '';
+
+                let totalMasuk = 0;
+                let totalKeluar = 0;
+                const listToPrint = getFilteredTransactions().length > 0 ? getFilteredTransactions() : transaksiData;
+
+                if (!listToPrint || listToPrint.length === 0) {
+                    showToast('Tidak ada data transaksi keuangan untuk dicetak!');
+                    return;
+                }
+
+                listToPrint.forEach((trx, index) => {
+                    const isMasuk = trx.jenis === 'pemasukan';
+                    const nominal = parseInt(trx.nominal) || 0;
+                    if (isMasuk) totalMasuk += nominal;
+                    else totalKeluar += nominal;
+
+                    const tr = document.createElement('tr');
+                    tr.className = index % 2 === 0 ? 'bg-white' : 'bg-slate-50';
+                    tr.innerHTML = `
+                        <td class="p-1.5 border border-slate-300 text-center font-bold">${index + 1}</td>
+                        <td class="p-1.5 border border-slate-300 font-mono text-[11px]">${trx.tgl || '-'}</td>
+                        <td class="p-1.5 border border-slate-300 font-bold">${trx.uraian || '-'}</td>
+                        <td class="p-1.5 border border-slate-300 text-center">${isMasuk ? 'Pemasukan' : 'Pengeluaran'}</td>
+                        <td class="p-1.5 border border-slate-300 text-right font-mono font-bold ${isMasuk ? 'text-emerald-800' : 'text-rose-800'}">
+                            ${isMasuk ? '+' : '-'}Rp ${nominal.toLocaleString('id-ID')}
+                        </td>
+                    `;
+                    pdfBody.appendChild(tr);
+                });
+
+                let saldoTotal = totalMasuk - totalKeluar;
+                if (document.getElementById('pdf-keuangan-pemasukan')) document.getElementById('pdf-keuangan-pemasukan').innerText = `+Rp ${totalMasuk.toLocaleString('id-ID')}`;
+                if (document.getElementById('pdf-keuangan-pengeluaran')) document.getElementById('pdf-keuangan-pengeluaran').innerText = `-Rp ${totalKeluar.toLocaleString('id-ID')}`;
+                if (document.getElementById('pdf-keuangan-saldo')) document.getElementById('pdf-keuangan-saldo').innerText = `Rp ${saldoTotal.toLocaleString('id-ID')}`;
+
+                const now = new Date();
+                const dateStr = now.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+                if (document.getElementById('pdf-keuangan-print-date')) document.getElementById('pdf-keuangan-print-date').innerText = `Cetak: ${dateStr}`;
+                if (document.getElementById('pdf-keuangan-footer-date')) document.getElementById('pdf-keuangan-footer-date').innerText = dateStr;
+
+                window.print();
+            } catch (err) {
+                console.error("Print Error:", err);
+                showToast('Gagal mencetak laporan keuangan!');
+            }
+        }
+
+        let uploadedPhotoBase64 = '';
+
+        function openUploadAktivitasModal() {
+            const modal = document.getElementById('upload-aktivitas-modal');
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closeUploadAktivitasModal() {
+            const modal = document.getElementById('upload-aktivitas-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function previewAktivitasFoto(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function (evt) {
+                    uploadedPhotoBase64 = evt.target.result;
+                    const prevImg = document.getElementById('akt-foto-preview');
+                    const container = document.getElementById('akt-foto-preview-container');
+                    if (prevImg && container) {
+                        prevImg.src = uploadedPhotoBase64;
+                        container.classList.remove('hidden');
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function handleUploadAktivitas(e) {
+            e.preventDefault();
+            const newAkt = {
+                id: Date.now(),
+                judul: document.getElementById('akt-input-judul').value,
+                kategori: document.getElementById('akt-input-kategori').value,
+                lokasi: document.getElementById('akt-input-lokasi').value,
+                waktu: document.getElementById('akt-input-waktu').value,
+                deskripsi: document.getElementById('akt-input-deskripsi').value,
+                foto: uploadedPhotoBase64 || 'https://placehold.co/600x400/166534/ffffff?text=Dokumentasi+Aktivitas'
+            };
+
+            aktivitasData.unshift(newAkt);
+            localStorage.setItem('rt05_aktivitas_data', JSON.stringify(aktivitasData));
+            renderAktivitasGrid('semua');
+            closeUploadAktivitasModal();
+            e.target.reset();
+            const prevContainer = document.getElementById('akt-foto-preview-container');
+            if (prevContainer) prevContainer.classList.add('hidden');
+            uploadedPhotoBase64 = '';
+            showToast('Aktivitas warga berhasil dipublikasikan!');
+        }
+
+        function filterAktivitas(kat) {
+            document.querySelectorAll('.akt-filter-btn').forEach(btn => {
+                if (btn.dataset.kat === kat) {
+                    btn.className = 'akt-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-rtgreen-800 text-rtcream-50 shadow';
+                } else {
+                    btn.className = 'akt-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-white text-rtgreen-900 border border-rtcream-300 hover:bg-rtcream-200';
+                }
+            });
+            renderAktivitasGrid(kat);
+        }
+
+        function renderAktivitasGrid(filterKat = 'semua') {
+            const grid = document.getElementById('aktivitas-grid');
+            if (!grid) return;
+
+            grid.innerHTML = '';
+            let list = aktivitasData.filter(item => filterKat === 'semua' || item.kategori === filterKat);
+
+            if (list.length === 0) {
+                grid.innerHTML = `<div class="col-span-full p-8 text-center text-slate-500 bg-white rounded-2xl border border-rtcream-300">Belum ada kegiatan untuk kategori ini.</div>`;
+                return;
+            }
+
+            list.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-2xl overflow-hidden border border-rtcream-300 shadow-sm hover:shadow-md transition flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div class="h-44 w-full bg-rtcream-200 relative overflow-hidden">
+                            <img src="${item.foto}" alt="${item.judul}" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://placehold.co/600x400/166534/ffffff?text=Dokumentasi+Warga';">
+                            <span class="absolute top-3 right-3 bg-rtgreen-900/90 text-rtcream-100 text-[10px] font-bold px-2.5 py-1 rounded-full backdrop-blur-sm uppercase">
+                                ${item.kategori}
+                            </span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-extrabold text-rtgreen-900 text-sm mb-1.5">${item.judul}</h3>
+                            <p class="text-slate-600 text-xs leading-relaxed mb-3">${item.deskripsi}</p>
+                            <div class="space-y-1 text-xs text-slate-500">
+                                <p class="flex items-center gap-1.5"><i class="fa-regular fa-clock text-rtgreen-700"></i> ${item.waktu}</p>
+                                <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rtgreen-700"></i> ${item.lokasi}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        async function handleFormSurat(e) {
+            e.preventDefault();
+            const btn = document.getElementById('btn-submit-surat');
+            const msgDiv = document.getElementById('surat-status-msg');
+
+            btn.disabled = true;
+            btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Memproses Surat...`;
+
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.innerHTML = `<i class="fa-brands fa-whatsapp text-base text-emerald-400"></i> Kirim Permohonan Surat`;
+                if (msgDiv) {
+                    msgDiv.className = "text-xs p-3 rounded-xl bg-emerald-100 text-emerald-800 border border-emerald-200 block";
+                    msgDiv.innerHTML = `<i class="fa-solid fa-circle-check"></i> Permohonan surat berhasil dikirim! Silakan konfirmasi ke Pengurus via WA.`;
+                }
+                document.getElementById('form-surat').reset();
+                showToast('Permohonan surat pengantar dikirim!');
+            }, 600);
+        }
+
+        async function handleFormLapor(e) {
+            e.preventDefault();
+            const btn = document.getElementById('btn-submit-lapor');
+            const msgDiv = document.getElementById('lapor-status-msg');
+
+            btn.disabled = true;
+            btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Mengirim Laporan...`;
+
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.innerHTML = `<i class="fa-solid fa-paper-plane text-rtgold-400"></i> Kirim Laporan Warga`;
+                if (msgDiv) {
+                    msgDiv.className = "text-xs p-3 rounded-xl bg-emerald-100 text-emerald-800 border border-emerald-200 block";
+                    msgDiv.innerHTML = `<i class="fa-solid fa-circle-check"></i> Laporan berhasil dikirimkan ke Pengurus RT 05. Terima kasih!`;
+                }
+                document.getElementById('form-lapor').reset();
+                showToast('Laporan aduan warga berhasil dikirim!');
+            }, 600);
+        }
+
+        function openEditWargaModal(id) {
+            const w = residentData.find(item => item.id === id);
+            if (!w) return;
+
+            document.getElementById('edit-warga-id').value = w.id;
+            document.getElementById('edit-warga-nama').value = w.nama || '';
+            document.getElementById('edit-warga-nik').value = w.nik || '';
+            document.getElementById('edit-warga-kk').value = w.kk || '';
+            document.getElementById('edit-warga-wa').value = w.hp || '';
+            document.getElementById('edit-warga-rumah').value = w.rumah || '';
+            document.getElementById('edit-warga-status').value = w.status || 'Tetap';
+
+            const modal = document.getElementById('modal-edit-warga');
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closeEditWargaModal() {
+            const modal = document.getElementById('modal-edit-warga');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function handleSaveEditWarga(e) {
+            e.preventDefault();
+            const id = parseInt(document.getElementById('edit-warga-id').value);
+            const index = residentData.findIndex(w => w.id === id);
+            if (index !== -1) {
+                residentData[index].nama = document.getElementById('edit-warga-nama').value;
+                residentData[index].nik = document.getElementById('edit-warga-nik').value;
+                residentData[index].kk = document.getElementById('edit-warga-kk').value;
+                residentData[index].hp = document.getElementById('edit-warga-wa').value;
+                residentData[index].rumah = document.getElementById('edit-warga-rumah').value;
+                residentData[index].status = document.getElementById('edit-warga-status').value;
+
+                localStorage.setItem('rt05_resident_data', JSON.stringify(residentData));
+                updateDemographicsUI();
+                renderDataWargaAdmin();
+                closeEditWargaModal();
+                showToast('Data warga berhasil diperbarui!');
+            }
+        }
+
+        function deleteWarga(id) {
+            residentData = residentData.filter(w => w.id !== id);
+            localStorage.setItem('rt05_resident_data', JSON.stringify(residentData));
+            updateDemographicsUI();
+            renderDataWargaAdmin();
+            showToast('Data warga telah dihapus!');
+        }
+
+        function printDataWargaPDF() {
+            const container = document.getElementById('printable-pdf-container');
+            if (!container) return;
+
+            let totalKK = residentData.length;
+            let totalJiwa = 0;
+            residentData.forEach(r => totalJiwa += 1 + (r.anggota ? r.anggota.length : 0));
+
+            let rowsHtml = '';
+            residentData.forEach((w, idx) => {
+                let famDetails = w.anggota && w.anggota.length > 0
+                    ? w.anggota.map(a => `${a.nama} (${a.hubungan})`).join(', ')
+                    : 'Tidak ada';
+
+                rowsHtml += `
+                    <tr class="${idx % 2 === 0 ? 'bg-white' : 'bg-slate-50'}">
+                        <td class="p-2 border text-center font-bold">${idx + 1}</td>
+                        <td class="p-2 border font-bold">${w.nama}</td>
+                        <td class="p-2 border font-mono">NIK: ${w.nik}<br>KK: ${w.kk}</td>
+                        <td class="p-2 border font-mono">${w.hp || '-'}</td>
+                        <td class="p-2 border">${w.rumah}</td>
+                        <td class="p-2 border text-center font-semibold">${w.status}</td>
+                        <td class="p-2 border text-xs">${famDetails}</td>
+                    </tr>
+                `;
+            });
+
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+
+            container.innerHTML = `
+                <div class="border-b-4 border-rtgreen-900 pb-4 mb-6 flex items-center justify-between">
+                    <div>
+                        <h1 class="text-xl font-extrabold uppercase text-rtgreen-950">Laporan Data Kependudukan RT 05 / RW 013</h1>
+                        <p class="text-xs text-slate-600 font-medium">Purigading Villa Besakih, Kel. Jatimelati, Kec. Pondok Melati, Kota Bekasi</p>
+                    </div>
+                    <div class="text-right text-xs">
+                        <p class="font-bold text-rtgreen-900">REKAPITULASI RESMI</p>
+                        <p class="text-slate-500">Tanggal: ${dateStr}</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 mb-6 text-xs text-center border p-3 rounded-lg bg-slate-50">
+                    <div class="flex-1"><p class="text-slate-500">Total KK</p><p class="text-base font-extrabold text-rtgreen-900">${totalKK} KK</p></div>
+                    <div class="flex-1"><p class="text-slate-500">Total Jiwa / Warga</p><p class="text-base font-extrabold text-rtgreen-900">${totalJiwa} Jiwa</p></div>
+                </div>
+
+                <table class="w-full text-xs text-left border-collapse border border-slate-300">
+                    <thead>
+                        <tr class="bg-slate-200 text-slate-800 font-bold border-b border-slate-300">
+                            <th class="p-2 border">No</th>
+                            <th class="p-2 border">Nama Kepala Keluarga</th>
+                            <th class="p-2 border">NIK / KK</th>
+                            <th class="p-2 border">No. HP/WA</th>
+                            <th class="p-2 border">Alamat Rumah</th>
+                            <th class="p-2 border">Status</th>
+                            <th class="p-2 border">Anggota Keluarga</th>
+                        </tr>
+                    </thead>
+                    <tbody>${rowsHtml}</tbody>
+                </table>
+
+                <div class="mt-12 flex justify-between items-end text-xs pt-8 border-t border-slate-300">
+                    <div>
+                        <p>Mengetahui,</p>
+                        <p class="font-bold mt-12 text-slate-800">Hari Fitriana</p>
+                        <p class="text-slate-500">Sekretaris RT 05</p>
+                    </div>
+                    <div class="text-right">
+                        <p>Bekasi, ${dateStr}</p>
+                        <p class="font-bold mt-12 text-slate-800">Hery Jauhari S.Sos.MM.</p>
+                        <p class="text-slate-500">Ketua RT 05 RW 013</p>
+                    </div>
+                </div>
+            `;
+
+            window.print();
+        }
+
+        function copyRekening() {
+            const no = appSettings.bankNo || '156-00-1234567-8';
+            const tempInput = document.createElement('input');
+            tempInput.value = no;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('Nomor rekening berhasil disalin!');
+        }
+
+        let uploadedIuranFotoBase64 = '';
+
+        function openModalLaporIuran() {
+            const modal = document.getElementById('modal-lapor-iuran');
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closeModalLaporIuran() {
+            const modal = document.getElementById('modal-lapor-iuran');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function previewIuranFoto(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function (evt) {
+                    uploadedIuranFotoBase64 = evt.target.result;
+                    const imgEl = document.getElementById('iuran-foto-preview');
+                    const container = document.getElementById('iuran-foto-preview-container');
+                    if (imgEl && container) {
+                        imgEl.src = uploadedIuranFotoBase64;
+                        container.classList.remove('hidden');
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function handleUploadIuran(e) {
+            e.preventDefault();
+            const newIuran = {
+                id: Date.now(),
+                nama: document.getElementById('iuran-input-nama').value,
+                rumah: document.getElementById('iuran-input-rumah').value,
+                bulan: document.getElementById('iuran-input-bulan').value,
+                nominal: document.getElementById('iuran-input-nominal').value,
+                foto: uploadedIuranFotoBase64
+            };
+
+            iuranReportsData.unshift(newIuran);
+            localStorage.setItem('rt05_iuran_reports', JSON.stringify(iuranReportsData));
+            closeModalLaporIuran();
+            e.target.reset();
+            uploadedIuranFotoBase64 = '';
+            const container = document.getElementById('iuran-foto-preview-container');
+            if (container) container.classList.add('hidden');
+            showToast('Bukti transfer iuran berhasil dikirim!');
+        }
+
+        function renderIuranReportsAdmin() {
+            const tbody = document.getElementById('adm-table-iuran-body');
+            if (!tbody) return;
+
+            tbody.innerHTML = '';
+            if (iuranReportsData.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="p-4 text-center text-slate-500">Belum ada laporan transfer iuran dari warga.</td></tr>`;
+                return;
+            }
+
+            iuranReportsData.forEach((iuran, idx) => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-rtcream-50 transition';
+                tr.innerHTML = `
+                    <td class="p-2.5 font-bold text-center">${idx + 1}</td>
+                    <td class="p-2.5 font-bold text-rtgreen-900">${iuran.nama}</td>
+                    <td class="p-2.5 font-semibold text-slate-700">${iuran.rumah}</td>
+                    <td class="p-2.5 font-mono text-slate-600">${iuran.bulan}</td>
+                    <td class="p-2.5 font-bold text-emerald-700 font-mono">Rp ${parseInt(iuran.nominal || 0).toLocaleString('id-ID')}</td>
+                    <td class="p-2.5 text-center">
+                        ${iuran.foto ? `<a href="${iuran.foto}" target="_blank" class="text-xs font-bold text-blue-600 hover:underline"><i class="fa-solid fa-image mr-1"></i>Lihat Bukti</a>` : '-'}
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function openConfigModal() {
+            const modal = document.getElementById('config-modal');
+            const input = document.getElementById('gs-url-input');
+            if (modal) modal.classList.remove('hidden');
+            if (input) input.value = GS_ENDPOINT_URL;
+        }
+
+        function closeConfigModal() {
+            const modal = document.getElementById('config-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function saveGSConfig() {
+            const urlVal = document.getElementById('gs-url-input').value.trim();
+            GS_ENDPOINT_URL = urlVal;
+            localStorage.setItem('rt05_gs_endpoint', urlVal);
+            showToast('Endpoint URL Google Apps Script disimpan!');
+            closeConfigModal();
+        }
+
+        function initCharts() {
+            const ctxGender = document.getElementById('genderChart').getContext('2d');
+            genderChartInstance = new Chart(ctxGender, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Laki-Laki', 'Perempuan'],
+                    datasets: [{
+                        data: [0, 0],
+                        backgroundColor: ['#2563eb', '#ec4899'],
+                        borderWidth: 2,
+                        borderColor: '#ffffff'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '52%',
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: { font: { size: 9, family: 'Plus Jakarta Sans', weight: '600' }, boxWidth: 10, padding: 6, color: '#475569' }
+                        }
+                    }
+                }
+            });
+
+            const ctxStatus = document.getElementById('statusWargaChart').getContext('2d');
+            statusWargaChartInstance = new Chart(ctxStatus, {
+                type: 'pie',
+                data: {
+                    labels: ['Warga Tetap', 'Kontrak'],
+                    datasets: [{
+                        data: [0, 0],
+                        backgroundColor: ['#16a34a', '#f59e0b'],
+                        borderWidth: 2,
+                        borderColor: '#ffffff'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { font: { size: 9, family: 'Plus Jakarta Sans', weight: '600' }, boxWidth: 10, padding: 6, color: '#475569' } }
+                    }
+                }
+            });
+
+            const ctxKeuangan = document.getElementById('keuanganChart').getContext('2d');
+            keuanganChartInstance = new Chart(ctxKeuangan, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Total Pemasukan', 'Total Pengeluaran'],
+                    datasets: [{
+                        data: [0, 0],
+                        backgroundColor: ['#16a34a', '#e11d48'],
+                        borderWidth: 2,
+                        borderColor: '#ffffff'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'bottom', labels: { font: { size: 10, family: 'Plus Jakarta Sans' } } } }
+                }
+            });
+
+            const ctxIuranBulan = document.getElementById('iuranBulanChart').getContext('2d');
+            iuranBulanChartInstance = new Chart(ctxIuranBulan, {
+                type: 'bar',
+                data: {
+                    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Ags', 'Sep', 'Okt', 'Nov', 'Des'],
+                    datasets: [{
+                        label: 'Pemasukan Iuran (Rp)',
+                        data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                        backgroundColor: '#16a34a',
+                        borderRadius: 6,
+                        hoverBackgroundColor: '#15803d'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return 'Total Pemasukan: Rp ' + context.parsed.y.toLocaleString('id-ID');
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                font: { size: 9, family: 'Plus Jakarta Sans' },
+                                callback: function(value) {
+                                    if (value >= 1000000) return (value / 1000000) + ' Jt';
+                                    if (value >= 1000) return (value / 1000) + ' Rb';
+                                    return value;
+                                }
+                            }
+                        },
+                        x: { ticks: { font: { size: 9, family: 'Plus Jakarta Sans' } } }
+                    }
+                }
+            });
+        }
+
+        // Expose functions globally to window
+        window.printLaporanKeuanganPDF = printLaporanKeuanganPDF;
+        window.getFilteredTransactions = getFilteredTransactions;
+        window.resetFilterKeuangan = resetFilterKeuangan;
+        window.renderKeuanganAdminTable = renderKeuanganAdminTable;
+        window.deleteTransaksi = deleteTransaksi;
+        window.showToast = showToast;
+
+        window.addEventListener('load', function () {
+            initCharts();
+            renderProfileAndRoadmapUI();
+            updateDemographicsUI();
+            renderKeuanganTable();
+            renderAktivitasGrid('semua');
+            updateAdminUI();
+        });
+    </script>
+</body>
+</html>
